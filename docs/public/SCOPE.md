@@ -4,7 +4,7 @@
 
 The published mathematics gives conditional determination, quotient, refinement, transport, record, control and constraint criteria. It uses known mathematics. The finite tests check witnesses and bounded enumerations; general proofs are textual, not proof-assistant verified. The philosophical position is consistent with those results. This does not confirm SS.
 
-Some objections contest SS itself; others concern the adequacy of a particular model. A consequence settled conditionally under SS does not refute a competing metaphysics. Conversely, requiring an independent remainder as a premise of SS would import the very commitment the position rejects.
+Some objections contest SS itself; others concern the adequacy of a particular model. A consequence settled conditionally under SS does not refute a competing metaphysics. Conversely, requiring an additional ontological ground as a premise of SS would import the very commitment the position rejects.
 
 ## Strong objections
 
@@ -39,3 +39,7 @@ Incidence determines neither a metric nor spacetime. Exact represented intersect
 ## Modal articulation and its warrant
 
 In the [modal interpretation](MODALITY.md), modality articulates substantive relations and constraints. Its dependence is explanatory, not necessarily temporal or a derivation from wholly nonmodal grounds. Under SS, no independent modal remainder is left to explain. Particular capacities and counterfactual dependencies still need warrant: defining organization solely through the conclusion it is meant to justify would be circular. Q certifies neither that warrant nor completeness of the chosen account. An articulation's occurrence does not establish its content, mathematical compatibility does not establish implementation, and conditioning is not intervention.
+
+## Mathematics and its applicability
+
+The [mathematics application](MATHEMATICS.md) treats the applicability of mathematics as the recognition of retained constraints in new cases. Finding previously abstracted content in a new organization does not require a relation between two independent realities. This holds however the structure was reached, including through Steiner's formally motivated analogies. How reliable such strategies of discovery are remains a methodological question. Why a particular world exhibits particular constraints remains a physical question. Universality is relative to an abstraction. Determinacy is not accessibility. Unlimited development is not a completed totality. Whether statements independent of ZFC have definite truth values is not decided. SS excludes extra-structural mathematical determinacy, including necessarily existing abstract objects, as a philosophical commitment. The separate finding that mathematics supplied no well-defined problem requiring such a ground covers the cases examined. It is not an impossibility proof. A defended argument for such a ground would be an external challenge to SS.

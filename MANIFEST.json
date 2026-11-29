@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_commit": "2a34943858e3e0da185a787d2b5b351c7d4d53bf",
+  "source_commit": "a09fb767dc0aa791155075eaafa63c70e2348123",
   "licensing_status": "ACTIVE",
   "release_authorized": true,
   "publication_and_push_authorized": true,
@@ -88,8 +88,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5235,
-      "sha256": "b9abcc773423f78ceff62a5f333019c90e49700a7e7a3e4592625d02b4a204d9",
+      "bytes": 5529,
+      "sha256": "2790db7a6ac6878a1142d78aacd353684eb9965c661dc006eb50bb13d1936d44",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -97,8 +97,8 @@
     },
     {
       "path": "docs/public/ARGUMENTS.md",
-      "bytes": 8739,
-      "sha256": "ab2d09b9d39dde9ad22eb722b355345bc1feb46cea7fa07ad632685f22fa3e0e",
+      "bytes": 10354,
+      "sha256": "f2beeca90b8df17c549f3015f3c0c06f949c99dc8060fcb0e6dbcf8ba78a2dfb",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/public/BIBLIOGRAPHY.md",
-      "bytes": 11770,
-      "sha256": "7085a32efe89e9ae13727cc882c0df8405b44b7ab6bb2e7ec0dc90d5a4a02bc5",
+      "bytes": 20255,
+      "sha256": "eaa2bbd4de178e7318f2a125050a139497b70b9d46169813f9a15bc2facf2ac5",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -115,12 +115,21 @@
     },
     {
       "path": "docs/public/EXAMPLES.md",
-      "bytes": 8472,
-      "sha256": "26785d20a0ee476db472dc99615e8db44ef81d6e3181accdef62578238ca0639",
+      "bytes": 8569,
+      "sha256": "b2db3d59bd1e3ca13f7e6053dc688025e678b487f7b7b036245490bdd6cab22f",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved"
+    },
+    {
+      "path": "docs/public/MATHEMATICS.md",
+      "license": "CC-BY-4.0",
+      "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
+      "copyright_year": 2026,
+      "origin": "project-material-owner-approved",
+      "bytes": 28079,
+      "sha256": "faa09736368f39a208d7478024195ab40e6eb1be1b1f88f253c10277426c968a"
     },
     {
       "path": "docs/public/MODALITY.md",
@@ -137,8 +146,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 9709,
-      "sha256": "fd0bdd855f50a7fb9107fcf6d6ffa1e041f5f82d2f98745d718159586337ca55"
+      "bytes": 9771,
+      "sha256": "3559d0601f38e296efe5dc4aa956cc787ad43a3e76f54bbc0c6304fc8e788130"
     },
     {
       "path": "docs/public/OPEN_HISTORIES.md",
@@ -151,8 +160,8 @@
     },
     {
       "path": "docs/public/OVERVIEW.md",
-      "bytes": 15512,
-      "sha256": "2a6d2c202bf36f2cc8ed391219b438d5999f4b9b52e9afe7f9862d2fc9c69de0",
+      "bytes": 15981,
+      "sha256": "c16ea71fc7d7dc493604d642ffcca9ee97342c01768af00413bbc884f6c7645e",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -160,8 +169,8 @@
     },
     {
       "path": "docs/public/PHENOMENAL_STRUCTURALISM.md",
-      "bytes": 8535,
-      "sha256": "e9db9cf4dc7f2aad95c6e696ea4d4a92a6666fa1d9cba641fb39d8013fe07fde",
+      "bytes": 8800,
+      "sha256": "438668fa34f7e87d3b45d34c95ec3be30c2dc55d8065fae8df711d1642de053f",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -178,8 +187,8 @@
     },
     {
       "path": "docs/public/RESULTS.md",
-      "bytes": 9055,
-      "sha256": "6512c7835c25fdd4cd0e7f1135d47b4f6ec32c22f3565750a7f069a233c5df02",
+      "bytes": 9882,
+      "sha256": "de12e5e3d59fefbc45ec0311412ccc2daf375276c0fa2963732d5b601d9a91f9",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -187,8 +196,8 @@
     },
     {
       "path": "docs/public/SCOPE.md",
-      "bytes": 9823,
-      "sha256": "b0900b5c79fd988de6e308d1b194fd763db944a2126c92fa7eb844cca1e09352",
+      "bytes": 10982,
+      "sha256": "0006834dc1bb51d878cde9671e70301ef8408d990ebca079bd192c0e1fb456e8",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,

@@ -50,7 +50,7 @@ The abbreviations below are result identifiers, not additional primitives. Each 
 
 The files ending MODEL_ZOO give expanded finite tables for their paired theory files. [Countermodels](../../research/COUNTERMODELS.md) indexes central failures. [Reproducibility](REPRODUCIBILITY.md) maps suite names to exact commands. Passing an enumerated case does not prove the general theorem.
 
-A 30–60-minute route is core definitions → T0/RR proofs → transport → record sufficiency and support-expansion failure → static/update control distinction → joint constraints and the parity example → verification. Optional prediction and physical-representation appendices are not premises of the philosophical position.
+A route of about two to three hours is core definitions → T0/RR proofs → transport → record sufficiency and support-expansion failure → static/update control distinction → joint constraints and the parity example → verification. Optional prediction and physical-representation appendices are not premises of the philosophical position.
 
 ## Open histories: conditional audit
 
@@ -59,3 +59,7 @@ The [historical organization report](../../research/OPEN_HISTORICAL_MULTIPLICITY
 ## Modality: interpretation using existing results
 
 [SS and modality](MODALITY.md) and the [research audit](../../research/SS_MODALITY.md) apply QD/descent, constraint restriction and existing control countermodels. No new theorem or mathematical module is introduced. The positive claim about modal determinacy is conditional on philosophical SS, separately from the mathematical determination test.
+
+## Mathematics: interpretation using existing results
+
+[Mathematics, Abstraction and Structural Necessity](MATHEMATICS.md) uses only existing results. CO1/T0 supplies the saturation criterion C=f⁻¹(f(C)) and countermodel CM M14. CRS1 and AI2 give equal-kernel records and irreversible forgetting. CO2 and CM M10 give adequate and inadequate translation. Coordination M4 and the parity projection checks give the XOR loss of a joint constraint. QD5 is the whole-query firewall. AI7 and the table above separate determinacy from availability. CRS3, CO3/M16 and E2E-B separate local sufficiency from global completeness. Incompleteness and uncomputability are cited as standard results. No new theorem or module is introduced, and the application's claims about applicability are conditional on philosophical SS.
