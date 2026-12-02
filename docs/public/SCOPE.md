@@ -43,3 +43,48 @@ In the [modal interpretation](MODALITY.md), modality articulates substantive rel
 ## Mathematics and its applicability
 
 The [mathematics application](MATHEMATICS.md) treats the applicability of mathematics as the recognition of retained constraints in new cases. Finding previously abstracted content in a new organization does not require a relation between two independent realities. This holds however the structure was reached, including through Steiner's formally motivated analogies. How reliable such strategies of discovery are remains a methodological question. Why a particular world exhibits particular constraints remains a physical question. Universality is relative to an abstraction. Determinacy is not accessibility. Unlimited development is not a completed totality. Whether statements independent of ZFC have definite truth values is not decided. SS excludes extra-structural mathematical determinacy, including necessarily existing abstract objects, as a philosophical commitment. The separate finding that mathematics supplied no well-defined problem requiring such a ground covers the cases examined. It is not an impossibility proof. A defended argument for such a ground would be an external challenge to SS.
+
+## Relations, absence, chance and levels
+
+The [general-metaphysics application](RELATIONS.md) finds no further fact once the concrete relations are taken into account. This holds for the unity of relation and relata, for absolute nothing, negative truths, chance, composition, levels and grounding. Armstrong's states of affairs and totality facts, van Inwagen's statistical argument for something, and Kim's exclusion argument are treated as substantive opponents. SS proves neither that something exists necessarily nor that the world is deterministic or indeterministic. It derives no interpretation of quantum probability and denies none of the real asymmetries of determination, causation and organization.
+
+## Status of open questions
+
+Unfinished scientific knowledge is not unfinished philosophical argument. Four kinds of open question are kept apart:
+
+1. a substantive task for a particular scientific or mathematical model;
+2. a limitation of an existing formal construction;
+3. an external philosophical objection to SS;
+4. an unresolved problem in the foundations of SS itself.
+
+Questions of the first two kinds are not, by themselves, research debts of SS. A question already examined is not reopened merely because its scientific content is not exhausted.
+
+| Question | Kind | Present status |
+|---|---|---|
+| Particular content of experience: colour composition, unpleasantness, organization of the field | 1 | Research into specified differences and dependencies. No general demand to add phenomenality after these are explained ([objections](#strong-objections)) |
+| Negro: Relational Mary, Novel Experience, Lonely Experience | 1 and 3 | Concrete tasks of acquisition, stability and counting unit belong to kind 1. An argument for nonrelational constitution belongs to kind 3. The universal inference is a known logical limit ([comparison](PHENOMENAL_STRUCTURALISM.md)) |
+| Quantum probability, the Born rule | 1, with the core restriction of kind 2 | Physics supplies the probabilistic relations. Irreducible probabilistic relations are not Q ([chance](RELATIONS.md#chance)) |
+| Absolute historical uniqueness | Not a debt | The claim carries its own burden. Causal and temporal reconstruction belongs to kinds 1 and 2 ([open histories](OPEN_HISTORIES.md)) |
+| Causation, including causation by absence | 1 and 2 | Justified intervention rules for particular models; the scope of the control results |
+| Absolute fundamentality, grounding | 3 | SS excludes a further grounding relation that would certify relations already established. This rests on philosophical argument; no formal proof is claimed. Primitive grounding is the opposing external position ([levels](RELATIONS.md#composition-levels-and-emergence)) |
+| Composition and levels | 1 | Which relations matter for a given task. No further fact of composition |
+| Emergence | Not a debt | After semantic analysis no separate ontological problem remains. Particular relations (phase transitions, organization, coarse causation) are kind 1 ([audit](RELATIONS.md#what-emergence-names)) |
+| Modality, mathematical necessity | 1, plus methodology | Warrant for particular capacities and correspondences; reliability of formal strategies of discovery |
+| Implementation beyond supplied grammars; proof mechanization | 2 | Formal and engineering limits of the present constructions |
+| Arguments for or against SS | 3 | Open to argument, as any philosophical commitment is |
+
+**The necessary nonrelational ground.** This is the strongest form of the objection. It concedes that the nonrelational nature never varies independently of the relations. It holds instead that the nature necessarily constitutes the ground of their determinacy. Every difference would be a difference *of* something with an intrinsic nature, revealed in acquaintance, on which the relations depend. Q-factorization cannot decide the issue, and pointing out that no independent empirical difference exists would answer only a supervenience claim. SS asserts more: there is no such ground, necessary or not. The argument turns on what content is attributed to the proposed nature.
+
+1. **The nature articulates concrete content**, such as a particular qualitative character with its own similarities and contrasts. That content is substantive determinacy. Its relations must then be investigated, as for any content. Declaring it nonstructural in advance assumes what is in question.
+2. **The nature adds a ground to content already articulated**, with no further content of its own. Then the transition from “this content is determinate” to “this determinacy requires a ground beyond it” must itself be justified. The usual reasons do not supply that justification:
+   - The need to unify relata and relation fails, because relation and relata are articulations of one determinacy ([relations and relata](RELATIONS.md#relations-and-relata)).
+   - The claim that relations need relata fails, because relata are the same determinacy differently articulated.
+   - The worry that bare structure is empty concerns thin patterns, not substantive relations ([content and grounds](OVERVIEW.md#content-and-grounds)).
+   - Asking why there is determinacy at all lacks a specified contrast, as Leibniz's question does ([absolute nothing](RELATIONS.md#absolute-nothing)).
+3. **Necessary connection does not establish separate ontological status.** Necessary connection also holds between two articulations of one determinacy: a relation and its relata cannot come apart. Necessity therefore cannot show that the proposed ground is something additional rather than another articulation. Showing that would need a difference between the ground and the relational determinacy. The ground differs from it neither in content (otherwise case 1 applies) nor in modal profile, since it is necessarily connected. Without such a difference, asserting a distinct ground posits determinacy without content.
+
+This also covers the familiar case of necessarily coexisting but distinct items, such as Socrates and his singleton set. Their distinctness is articulated by a relation: one is a member of the other. The case confirms that distinctness needs a difference. It does not show that distinctness can lack one.
+
+**Status.** This is a philosophical argument for SS's ontological thesis, not a mathematical theorem. SS asserts its conclusion and does not weaken it to a claim about detectability, scientific need, independent variation or economy. The argument relies on the principle that ontological distinctness needs a difference. Positions that accept primitive distinctness, or a primitive direction of grounding that needs no articulable asymmetry (Fine 2012; Schaffer 2009, 2016), reject that principle. So do appeals to the revelation of intrinsic natures in acquaintance. They are the live external objections, recorded under kind 3: open to argument, not missing pieces of SS's own work.
+
+**Kind 4.** No unresolved problem in the foundations of SS was identified in this audit. That finding covers the questions examined. It does not prove that none can arise. A cogent argument of kind 3 would challenge SS directly.

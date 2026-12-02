@@ -1,6 +1,6 @@
 # Phenomenal structuralism: comparisons and objections
 
-**Status: philosophical comparison (HEUR); substantive questions marked OPEN.** No consciousness theory, mathematical result or core premise is added. SS is the separate commitment stated in [OVERVIEW](OVERVIEW.md); these authors do not jointly endorse it. Full references and primary-text links appear once in the [bibliography](BIBLIOGRAPHY.md#phenomenal-structuralism).
+**Status: philosophical comparison (HEUR); substantive questions marked OPEN.** OPEN marks a concrete task for particular models or arguments. It does not mark an internal debt of SS; see the [register of open questions](SCOPE.md#status-of-open-questions). No consciousness theory, mathematical result or core premise is added. SS is the separate commitment stated in [OVERVIEW](OVERVIEW.md); these authors do not jointly endorse it. Full references and primary-text links appear once in the [bibliography](BIBLIOGRAPHY.md#phenomenal-structuralism).
 
 ## Different commitments
 

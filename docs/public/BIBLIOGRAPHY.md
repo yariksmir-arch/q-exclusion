@@ -101,3 +101,54 @@ Sources for [Mathematics, Abstraction and Structural Necessity](MATHEMATICS.md).
 | Baker, A. (2005), “Are there Genuine Mathematical Explanations of Physical Phenomena?,” *Mind* 114, 223–238; [DOI](https://doi.org/10.1093/mind/fzi223) | Periodical cicadas and enhanced indispensability |
 | Beall, JC and Restall, G. (2006), *Logical Pluralism*, Oxford University Press; [DOI](https://doi.org/10.1093/acprof:oso/9780199288403.001.0001) | Generalized Tarski thesis |
 | Hamkins, J. D. (2012), “The set-theoretic multiverse,” *Review of Symbolic Logic* 5(3), 416–449; [DOI](https://doi.org/10.1017/S1755020311000359) | Dispute over the determinacy of independent statements |
+
+## Relations, absence, chance and levels
+
+Sources for [Relations, Absence, Chance and Levels](RELATIONS.md). DOIs were resolved against registry metadata on 2026-12-02. The located passages of Bradley, Leibniz and Bergson were checked in the linked scans. Montévil and Mossio (2015) appear in the first table. Opponent positions are cited as such. No source is a premise of SS.
+
+| Reference | Use and reading location |
+|---|---|
+| Bradley, F. H. (1893), *Appearance and Reality*, 2nd ed. 1897; [scan of 1902 printing](https://archive.org/details/appearanceandre00bradgoog) | Ch. III, pp. 32–33: relation and quality; new relations required without end |
+| Armstrong, D. M. (1997), *A World of States of Affairs*, Cambridge University Press; [DOI](https://doi.org/10.1017/CBO9780511583308) | States of affairs as unifiers; opponent position |
+| Maurin, A.-S. (2012), “Bradley’s Regress,” *Philosophy Compass* 7(11), 794–807; [DOI](https://doi.org/10.1111/j.1747-9991.2012.00516.x) | Survey of responses and of when the regress is vicious |
+| Betti, A. (2015), *Against Facts*, MIT Press; [DOI](https://doi.org/10.7551/mitpress/9780262029216.001.0001) | Critique of facts as unifiers; relations that relate |
+| Leibniz, G. W. (1714), “Principles of Nature and of Grace, Founded on Reason,” in *The Monadology and Other Philosophical Writings*, trans. R. Latta, Oxford, 1898; [scan](https://archive.org/details/monadologyotherp00leibrich) | §7: why something rather than nothing; “nothing” simpler than “something” |
+| Bergson, H. (1907), *L’Évolution créatrice*; trans. A. Mitchell, *Creative Evolution*, Holt, 1911; [scan](https://archive.org/details/creativeevolutio00berg_1) | Ch. IV: the absolute nought as a pseudo-idea |
+| van Inwagen, P. (1996), “Why Is There Anything At All?,” *Aristotelian Society Supplementary Volume* 70, 95–110 (symposium with E. J. Lowe, 111–120); [DOI](https://doi.org/10.1093/aristoteliansupp/70.1.95) | Statistical argument; opponent position |
+| Baldwin, T. (1996), “There might be nothing,” *Analysis* 56(4), 231–238; [DOI](https://doi.org/10.1093/analys/56.4.231) | Subtraction argument |
+| Rodriguez-Pereyra, G. (1997), “There Might Be Nothing: The Subtraction Argument Improved,” *Analysis* 57(3), 159–166; [DOI](https://doi.org/10.1093/analys/57.3.159) | Improved subtraction argument |
+| Rundle, B. (2004), *Why there is Something rather than Nothing*, Oxford University Press; [DOI](https://doi.org/10.1093/0199270503.001.0001) | Nothing as no coherent possibility |
+| Russell, B. (1919), “The Philosophy of Logical Atomism,” lectures III–IV, *Monist* 29(1), 32–63; [DOI](https://doi.org/10.5840/monist191929120) | Lecture III: negative facts |
+| Armstrong, D. M. (2004), *Truth and Truthmakers*, Cambridge University Press; [DOI](https://doi.org/10.1017/CBO9780511487552) | Totality facts for negative truths; opponent position |
+| Demos, R. (1917), “A Discussion of a Certain Type of Negative Proposition,” *Mind* 26(102), 188–196; [DOI](https://doi.org/10.1093/mind/XXVI.1.188) | Negation as incompatibility |
+| Molnar, G. (2000), “Truthmakers for negative truths,” *Australasian Journal of Philosophy* 78(1), 72–86; [DOI](https://doi.org/10.1080/00048400012349361) | Inconsistent set of truthmaker principles |
+| Lewis, D. (2004), “Void and Object,” in J. Collins, N. Hall and L. A. Paul (eds.), *Causation and Counterfactuals*, MIT Press, 277–290; [DOI](https://doi.org/10.7551/mitpress/1752.003.0011) | Causation by absence without absent entities |
+| Beebee, H. (2004), “Causing and Nothingness,” in the same volume, 291–308; [DOI](https://doi.org/10.7551/mitpress/1752.003.0012) | Denial that absences are causes |
+| Halpern, J. Y. and Hitchcock, C. (2015), “Graded Causation and Defaults,” *BJPS* 66(2), 413–457; [DOI](https://doi.org/10.1093/bjps/axt050) | Normality and defaults against profligate causation |
+| MacKenzie, D. I. et al. (2002), “Estimating Site Occupancy Rates When Detection Probabilities Are Less Than One,” *Ecology* 83(8), 2248–2255; [DOI](https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2) | Absence under imperfect detection |
+| Ioannidis, J. P. A. (2005), “Why Most Published Research Findings Are False,” *PLoS Medicine* 2(8), e124; [DOI](https://doi.org/10.1371/journal.pmed.0020124) | Fallibility of positive findings |
+| Cleland, C. E. (2002), “Methodological and Epistemic Differences between Historical Science and Experimental Science,” *Philosophy of Science* 69(3), 474–496; [DOI](https://doi.org/10.1086/342455) | Traces and overdetermination of the past |
+| Martin-Löf, P. (1966), “The definition of random sequences,” *Information and Control* 9(6), 602–619; [DOI](https://doi.org/10.1016/S0019-9958(66)80018-9) | Algorithmic randomness |
+| Earman, J. (1986), *A Primer on Determinism*, Reidel; [DOI](https://doi.org/10.1007/978-94-010-9072-8) | Ch. II: defining determinism |
+| Werndl, C. (2009), “Are deterministic descriptions and indeterministic descriptions observationally equivalent?,” *Stud. Hist. Phil. Mod. Phys.* 40(3), 232–242; [DOI](https://doi.org/10.1016/j.shpsb.2009.06.004) | Observational equivalence of deterministic and stochastic descriptions |
+| Eagle, A. (2004), “Twenty-One Arguments against Propensity Analyses of Probability,” *Erkenntnis* 60(3), 371–416; [DOI](https://doi.org/10.1023/b:erke.0000023408.61887.6a) | Critique of propensity analyses |
+| Eagle, A. (2005), “Randomness Is Unpredictability,” *BJPS* 56(4), 749–790; [DOI](https://doi.org/10.1093/bjps/axi138) | Randomness and unpredictability |
+| Hájek, A. (2009), “Fifteen Arguments Against Hypothetical Frequentism,” *Erkenntnis* 70(2), 211–235; [DOI](https://doi.org/10.1007/s10670-009-9154-1) | Critique of frequency analyses |
+| Hoefer, C. (2007), “The Third Way on Objective Probability: A Sceptic’s Guide to Objective Chance,” *Mind* 116(463), 549–596; [DOI](https://doi.org/10.1093/mind/fzm549) | Objective chance without fundamentality |
+| van Inwagen, P. (1990), *Material Beings*, Cornell University Press; [DOI](https://doi.org/10.7591/9781501713033) | Special composition question |
+| Kim, J. (1998), *Mind in a Physical World*, MIT Press; [DOI](https://doi.org/10.7551/mitpress/4629.001.0001) | Causal exclusion argument; opponent position |
+| Yablo, S. (1992), “Mental Causation,” *Philosophical Review* 101(2), 245–280; [DOI](https://doi.org/10.2307/2185535) | Proportionality |
+| Woodward, J. (2003), *Making Things Happen*, Oxford University Press; [DOI](https://doi.org/10.1093/0195155270.001.0001) | Interventionist causation |
+| Woodward, J. (2021), “Explanatory autonomy: the role of proportionality, stability, and conditional irrelevance,” *Synthese* 198, 237–265 (online 2018); [DOI](https://doi.org/10.1007/s11229-018-01998-6) | Level-relative explanation |
+| Rubenstein, P. K. et al. (2017), “Causal Consistency of Structural Equation Models,” *UAI 2017*; [author text](https://arxiv.org/abs/1707.00819) | Exact transformations between causal models |
+| Beckers, S. and Halpern, J. Y. (2019), “Abstracting Causal Models,” *AAAI* 33, 2678–2685; [DOI](https://doi.org/10.1609/aaai.v33i01.33012678) | Causal abstraction |
+| Hoel, E. P., Albantakis, L. and Tononi, G. (2013), “Quantifying causal emergence shows that macro can beat micro,” *PNAS* 110(49), 19790–19795; [DOI](https://doi.org/10.1073/pnas.1314922110) | Causal emergence measure |
+| Dewhurst, J. (2021), “Causal emergence from effective information: Neither causal nor emergent?,” *Thought* 10(3), 158–168; [DOI](https://doi.org/10.1002/tht3.489) | Critique of causal emergence |
+| Eberhardt, F. and Lee, L. L. (2022), “Causal Emergence: When Distortions in a Map Obscure the Territory,” *Philosophies* 7(2), 30; [DOI](https://doi.org/10.3390/philosophies7020030) | Critique of causal emergence |
+| Bedau, M. A. (1997), “Weak Emergence,” *Noûs* 31(s11) (*Philosophical Perspectives* 11), 375–399; [DOI](https://doi.org/10.1111/0029-4624.31.s11.17) | Weak emergence as derivational inaccessibility |
+| Wilson, J. M. (2014), “No Work for a Theory of Grounding,” *Inquiry* 57(5–6), 535–579; [DOI](https://doi.org/10.1080/0020174X.2014.907542) | Specific dependence relations instead of a general grounding relation |
+| Wilson, J. M. (2021), *Metaphysical Emergence*, Oxford University Press; [DOI](https://doi.org/10.1093/oso/9780198823742.001.0001) | Weak and strong emergence classified by comparing causal powers |
+| Fine, K. (2012), “Guide to Ground,” in F. Correia and B. Schnieder (eds.), *Metaphysical Grounding*, Cambridge University Press, 37–80; [DOI](https://doi.org/10.1017/cbo9781139149136.002) | Grounding as a general explanatory relation; opponent position |
+| Schaffer, J. (2009), “On What Grounds What,” in D. Chalmers, D. Manley and R. Wasserman (eds.), *Metametaphysics*, Oxford University Press, 347–383; [DOI](https://doi.org/10.1093/oso/9780199546046.003.0012) | Priority structure of grounding; opponent position |
+| Schaffer, J. (2016), “Grounding in the image of causation,” *Philosophical Studies* 173, 49–100 (online 2015); [DOI](https://doi.org/10.1007/s11098-014-0438-1) | Grounding modelled on structural causal models; opponent position |
+| Beckers, S., Eberhardt, F. and Halpern, J. Y. (2020), “Approximate Causal Abstractions,” *Proceedings of UAI 2019*, PMLR 115, 606–615; [text](https://proceedings.mlr.press/v115/beckers20a.html) | Approximate abstraction with an error measure |
