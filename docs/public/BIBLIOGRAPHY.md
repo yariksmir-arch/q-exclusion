@@ -29,6 +29,7 @@ These comparisons use the primary texts, including the argument and reply sectio
 | Kleiner, J. (2024), “Towards a structural turn in consciousness science,” *Consciousness and Cognition* 119, 103653; [DOI](https://doi.org/10.1016/j.concog.2024.103653), [published text](https://epub.ub.uni-muenchen.de/120081/1/1-s2.0-S1053810024000205-main.pdf) | §§3–5: metaphysics, mapping limits and quality-space methodology |
 | Negro, N. (2025), “Three arguments against metaphysical structuralism in consciousness research,” *Synthese* 206, article 8; [DOI](https://doi.org/10.1007/s11229-025-05103-6), [published text](https://d-nb.info/1374625108/34) | §§2–4: target distinction, all three objections and considered replies |
 | Isaac, A. M. C. (2025), “Phenomenal structure: What is it and what is it for?”, *Philosophy and the Mind Sciences* 6; [DOI](https://doi.org/10.33735/phimisci.2025.11773), [published text](https://www.pure.ed.ac.uk/ws/portalfiles/portal/596975618/IsaacPMS2025PhenomenalStructure.pdf) | §§2–6: geometry, constancy, valence, de-idealization, introspection and convergence limits |
+| Mancuso, K. et al. (2009), “Gene therapy for red–green colour blindness in adult primates,” *Nature* 461, 784–787; [DOI](https://doi.org/10.1038/nature08401), [author manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC2782927/) | Empirical comment on Novel Experience: thresholds before and after added L-opsin; authors' disclaimer about new sensations |
 
 ## Quantum organizations
 

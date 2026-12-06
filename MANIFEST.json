@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_commit": "3435d436d889dea1ba84ff48957c9e4b6562d5bf",
+  "source_commit": "7091318cf05f0c5917cecbe7819db84ec3af9030",
   "licensing_status": "ACTIVE",
   "release_authorized": true,
   "publication_and_push_authorized": true,
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/public/BIBLIOGRAPHY.md",
-      "bytes": 29864,
-      "sha256": "207e9db4275b3e93039e8ece93b2acc64dd3071032c1b20be5399efa1a1c3198",
+      "bytes": 30231,
+      "sha256": "3ffe7d387f43d4079dd1558f7a9131c25fc403983418002085a9ce55653cd204",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -155,8 +155,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 11498,
-      "sha256": "e63ae58bb0d3a2a12f512cba69376f203c156545601149f9a6ae103a00d70122"
+      "bytes": 12211,
+      "sha256": "9cdc441234bbdf5d1aa2d464d77b14f2a6ea523ec4bcb2bcccc3b21200d91a8e"
     },
     {
       "path": "docs/public/OVERVIEW.md",
@@ -169,8 +169,8 @@
     },
     {
       "path": "docs/public/PHENOMENAL_STRUCTURALISM.md",
-      "bytes": 8977,
-      "sha256": "0d9671fec45efc83dcb19b9a6ad5c9816be2829507d4db1aae6936ef8ac5fd73",
+      "bytes": 9386,
+      "sha256": "4c7591c826d49c4b504ee2fb2cef7305663e8876bc03045b785d3de180285238",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
