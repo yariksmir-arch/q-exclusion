@@ -34,7 +34,7 @@ These commands are read-only. Optional explicit output flags in a model script a
 
 ## Linux, macOS and CI
 
-The Python route uses platform-neutral standard-library APIs and is prepared for Linux/macOS. The [workflow for ac503d0](https://github.com/yariksmir-arch/q-exclusion/actions/runs/40654554647) passed on Windows, Ubuntu and macOS; Ubuntu/macOS execution was hosted, not local. The full canonical runner still invokes Windows PowerShell; the Python-only route does not replace its 178 checks. No unverified PowerShell port is advertised.
+The Python route uses platform-neutral standard-library APIs and runs on Linux and macOS. The full canonical runner still invokes Windows PowerShell; the Python-only route does not replace its 178 checks.
 
 The [CI workflow](../../.github/workflows/verify.yml) runs the full route on Windows and the Python route on Ubuntu/macOS, using pinned action commits and a read-only token. Published CI runs and their actual conclusions are available on the [repository Actions page](https://github.com/yariksmir-arch/q-exclusion/actions). Local verification remains independent of hosted CI.
 
@@ -50,22 +50,12 @@ python -B research/verification/reproduce_archive.py ../q-exclusion-reproduced.z
 
 The ZIP has sorted paths, fixed timestamps/modes and stored bytes without compression, so it does not depend on a compression-library version. It excludes .git. An extracted ZIP is a complete verification environment and can be initialized as a new independent Git repository.
 
-To reconstruct from public Git instead, clone [yariksmir-arch/q-exclusion](https://github.com/yariksmir-arch/q-exclusion). The public repository has independent history beginning with a new initial commit, and no submodule, alternates or shared object store. A clean clone and an extracted archive were verified separately during preparation. They require no file from the research source checkout.
+To reconstruct from public Git instead, clone [yariksmir-arch/q-exclusion](https://github.com/yariksmir-arch/q-exclusion). The repository has no submodules, alternates or shared object store.
 
-For an effective-license check, run:
-
-~~~powershell
-python -B research/verification/verify_public.py --require-licensed
-~~~
-
-MIT and CC BY 4.0 are active under the owner’s approval recorded in LICENSE-STATUS.json, with scope and attribution in [LICENSE-CONTENT.md](../../LICENSE-CONTENT.md) and [NOTICE.md](../../NOTICE.md). The --require-approved flag additionally checks authorization for Codex to upload, publish or push. The owner explicitly authorized publication at https://github.com/yariksmir-arch/q-exclusion on 2026-10-16; this snapshot records that authorization, so --require-approved passes. Agent-action authorization remains separate from recipients’ rights under the effective licenses.
+`python -B research/verification/verify_public.py --require-licensed` additionally checks that the MIT and CC BY 4.0 grants recorded in LICENSE-STATUS.json, [LICENSE-CONTENT.md](../../LICENSE-CONTENT.md) and [NOTICE.md](../../NOTICE.md) are in effect. `--require-approved` further checks that the snapshot records the owner's authorization to publish. Authorization to publish is separate from recipients' rights under the licences.
 
 ## Validation under Python optimization
 
 The integrity verifier and archive writer use explicit validation that remains active with `-O`, `-OO` and `PYTHONOPTIMIZE`. The finite test suites deliberately reject optimized Python, because optimization would remove their mathematical assertions. Run the documented test commands without optimization. The publication gate rejects an unauthorized snapshot in both normal and optimized modes.
 
-Distribute a checksum sidecar whose recorded filename exactly matches its ZIP. Original and reproduced ZIPs each have their own correspondingly named `.sha256` sidecar. If any payload changes, regenerate MANIFEST.json, rebuild both ZIPs, and regenerate both sidecars. A matching digest verifies bytes, not publication permission or the legal provenance of ownership.
-
-## Open-history controls
-
-Run `python -B research/verification/open_histories_check.py` for the finite witnesses and exhaustive small map checks in the [historical organization audit](../../research/OPEN_HISTORICAL_MULTIPLICITY.md). These check conditional mathematics, not SS, physical branching or the existence of worlds. The public CI runs this check separately from the preserved suites.
+If any payload changes, MANIFEST.json must be regenerated. A matching digest verifies bytes, not publication permission or provenance.

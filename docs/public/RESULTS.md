@@ -52,18 +52,11 @@ The files ending MODEL_ZOO give expanded finite tables for their paired theory f
 
 A route of about two to three hours is core definitions → T0/RR proofs → transport → record sufficiency and support-expansion failure → static/update control distinction → joint constraints and the parity example → verification. Optional prediction and physical-representation appendices are not premises of the philosophical position.
 
-## Open histories: conditional audit
+## Philosophical applications
 
-The [historical organization report](../../research/OPEN_HISTORICAL_MULTIPLICITY.md) applies existing factorization, record/control and independent-constraint criteria. OH-P1–2 distinguish determination, static sufficiency, update and retention; OH-N1–2 reject causal reconstruction from terminal records alone and world counting by raw representatives. The report includes assumptions, proofs, failure models and Q/transport audits. Its contribution is conceptual clarification, with no theorem-level novelty claim.
+The applications use existing results only and introduce no theorem, module or core change. Their philosophical conclusions are conditional on SS.
 
-## Modality: interpretation using existing results
-
-[SS and modality](MODALITY.md) and the [research audit](../../research/SS_MODALITY.md) apply QD/descent, constraint restriction and existing control countermodels. No new theorem or mathematical module is introduced. The positive claim about modal determinacy is conditional on philosophical SS, separately from the mathematical determination test.
-
-## Mathematics: interpretation using existing results
-
-[Mathematics, Abstraction and Structural Necessity](MATHEMATICS.md) uses only existing results. CO1/T0 supplies the saturation criterion C=f⁻¹(f(C)) and countermodel CM M14. CRS1 and AI2 give equal-kernel records and irreversible forgetting. CO2 and CM M10 give adequate and inadequate translation. Coordination M4 and the parity projection checks give the XOR loss of a joint constraint. QD5 is the whole-query firewall. AI7 and the table above separate determinacy from availability. CRS3, CO3/M16 and E2E-B separate local sufficiency from global completeness. Incompleteness and uncomputability are cited as standard results. No new theorem or module is introduced, and the application's claims about applicability are conditional on philosophical SS.
-
-## Relations, absence, chance and levels: interpretation using existing results
-
-[Relations, Absence, Chance and Levels](RELATIONS.md) relies on the following existing results. T0 operation descent is used for causal abstraction only in its exact scope. In deterministic models, pointwise descent of each intervention along the abstraction map implies the distributional exactness of the causal-abstraction literature. The converse fails, and approximate abstractions weaken the condition further; the application gives a two-state counterexample. The pairwise loss of the XOR constraint illustrates why a list of relata is a lossy articulation. Determinacy is kept apart from accessibility, as in the formal guide's table and AI7. Conditioning is kept apart from intervention, as in the control and modality results. The cited causal-abstraction literature states its conditions independently; no general equivalence with T0 is claimed. No theorem, empirical law or core change is introduced. The metaphysical conclusions are conditional on philosophical SS.
+- [Open histories](OPEN_HISTORIES.md) and its [formal report](../../research/OPEN_HISTORICAL_MULTIPLICITY.md): OH-P1–2 separate determination, static sufficiency, update and retention; OH-N1–2 reject causal reconstruction from terminal records alone and counting worlds by raw representatives.
+- [Modality](MODALITY.md) and its [research audit](../../research/SS_MODALITY.md): QD descent, constraint restriction and the control countermodels separating conditioning from intervention.
+- [Mathematics](MATHEMATICS.md): CO1/T0 for the saturation criterion C=f⁻¹(f(C)) and CM M14; CRS1 and AI2 for equal-kernel records and irreversible forgetting; CO2 and CM M10 for adequate and inadequate translation; coordination M4 and the parity checks for the pairwise loss of the XOR constraint; QD5 for the whole-query firewall; AI7 and the table above for determinacy versus availability; CRS3, CO3/M16 and E2E-B for local sufficiency versus global completeness.
+- [Relations](RELATIONS.md): T0 operation descent is used for causal abstraction only in its exact scope. In deterministic models, pointwise descent of each intervention implies the distributional exactness of the causal-abstraction literature. The converse fails, and the application gives a two-state counterexample; no general equivalence with T0 is claimed.

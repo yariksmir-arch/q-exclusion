@@ -1,30 +1,30 @@
 # Q-Exclusion
 
-The project begins with differences given in experience. **Experience is primary access to determinacy.** Colour, pain, remembered change and experienced action supply concrete starting differences; their articulation and explanation can be corrected. Experience is no separate substance, privileged first person or ontological cause of all relations. Scientific descriptions arise within inquiry and can transform subsequent discrimination; their success does not automatically make them an absolute foundation of the determinacy through which they are constructed and checked.
+When the scientific account of a colour, a pain or a capacity has been given, is something still left over: a further fact of phenomenality, modality or grounding that the account has not touched? This project argues that nothing ontological is left over, and that the appearance of a remainder usually comes from the form of the question rather than from its subject matter.
 
-**Structural Sufficiency (SS)** is the related, logically distinct commitment that there is no additional ontological determinacy beyond substantive differences and relations. This excludes an additional nonrelational ground even if its connection to those relations is claimed to be necessary; it is stronger than supervenience or a ban on freely varying parameters. SS requires neither a complete description nor a global perspective. It institutes no initial phenomenal/nonphenomenal division and does not say that every relation is phenomenal.
+**The starting point.** Inquiry begins with differences given in experience: colour, pain, remembered change, experienced action. Experience is primary access to determinacy. It is not a separate substance, a privileged first person or the cause of all other relations, and its articulations can be corrected. Scientific descriptions arise within this inquiry and can reshape later discrimination; their success does not make them the foundation of the determinacy through which they are built and checked.
 
-The philosophical zombie is a useful [illustration](docs/public/EXAMPLES.md), without adopting its physical/phenomenal division as the project's starting ontology. Equal behaviour or a physical description does not establish exhaustive substantive identity. A demand for an extra fact after a concrete difference has been explained must specify what it adds.
+**The position.** *Structural Sufficiency* (SS) holds that there is no ontological determinacy beyond substantive differences and relations. This is stronger than supervenience. SS excludes not only a remainder that could vary while the relations stay fixed, but also a nonrelational ground claimed to be necessarily connected to them. It requires neither a complete description nor a global perspective, and it does not begin by dividing relations into phenomenal and nonphenomenal kinds.
 
-**Q-exclusion** separates two tasks. The mathematical Q-test checks whether a specified answer follows from a stated account; failure calls for new content relative to that account. SS separately excludes additional ontological determinacy beyond substantive relations. When an allegedly inexplicable residue appears, first examine whether the question itself introduced that extra requirement. Missing knowledge alone establishes no such remainder, and the Q-test does not prove SS.
+**The formal tool.** The project's name comes from the *Q-test*, a standard factorization criterion: an answer follows from a stated account exactly when it does not vary among cases the account treats as equal. A failed test shows that new content is needed relative to that account. It does not show that the content is nonstructural, and it does not prove SS. SS is defended by philosophical argument.
 
-The positive result is a more precise division of explanatory work: which particular differences and dependencies need accounting for, what supports a capacity or counterfactual, and which circumstances matter to responsibility? These questions retain their content under SS. The [worked examples](docs/public/EXAMPLES.md) distinguish them from the extra ontological demand. Known factorization, quotient, record and control mathematics checks what follows from supplied content and available access; no theorem-level mathematical novelty is claimed.
+**The argument.** A proposed further ground either carries content of its own, in which case it is one more substantive difference to investigate, or it carries none. In that case nothing distinguishes it from the determinacy it is supposed to ground. Necessary connection cannot supply the missing difference, because two articulations of one determinacy are also necessarily connected. The argument rests on the principle that distinctness requires a difference. Haecceitists, primitivists about grounding and Russellian views on which acquaintance reveals intrinsic natures each reject a premise. They are SS's main opponents. The [argument](docs/public/ARGUMENTS.md) states the premises and their costs.
+
+**What it yields.** The leftover question is replaced by definite ones: which differences and dependencies need explaining, what supports a capacity or counterfactual, and which circumstances bear on responsibility. These questions keep their full content under SS.
 
 ## Read
 
-- **Philosopher, 30–40 minutes:** [worked examples](docs/public/EXAMPLES.md) → [baseline](docs/public/OVERVIEW.md) → [argument map](docs/public/ARGUMENTS.md) → [objections and limits](docs/public/SCOPE.md).
-- **Mathematician, 2–3 hours:** [formal guide and proof map](docs/public/RESULTS.md) → linked definitions, proofs and countermodels → [reproducibility](docs/public/REPRODUCIBILITY.md).
+- **Philosopher, about an hour:** [the position](docs/public/OVERVIEW.md) → [the argument](docs/public/ARGUMENTS.md) → [objections and limits](docs/public/SCOPE.md) → [worked examples](docs/public/EXAMPLES.md).
+- **Mathematician, two to three hours:** [formal guide and proof map](docs/public/RESULTS.md) → linked definitions, proofs and countermodels → [reproducibility](docs/public/REPRODUCIBILITY.md).
 
-Applications, each with its own stated limits:
+Applications, each self-contained:
 
-- [Structuralist consciousness research: comparisons and objections](docs/public/PHENOMENAL_STRUCTURALISM.md): comparisons with structuralist consciousness research and the Mary, novel and isolated experience objections; philosophical assessment with open adequacy questions.
-- [Modality and possible worlds](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a completed world catalogue; interpretation conditional on SS.
-- [Open histories](docs/public/OPEN_HISTORIES.md): why SS does not entail absolute historical uniqueness; interpretive permission, not evidence for many worlds.
-- [Normativity, ethics and free will](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility; conditional application using existing theories, without deriving an ethical verdict.
-- [Relations, absence, chance and levels](docs/public/RELATIONS.md): Bradley's regress, absolute nothing, negative facts, interpretations of chance, composition, causal exclusion and emergence; philosophical application that derives no new law or theorem.
-- [Mathematics, abstraction and structural necessity](docs/public/MATHEMATICS.md): abstraction as content-preserving generalization, Wigner's and Steiner's problems of applicability and other hard questions; uses existing factorization results and claims no new theorem.
-
-The [comparison map](docs/public/ARGUMENTS.md#philosophical-neighbours) locates the philosophical wager among its predecessors.
+- [Phenomenal structuralism](docs/public/PHENOMENAL_STRUCTURALISM.md): comparison with structuralist consciousness research; the Mary, novel-experience and lonely-experience objections.
+- [Modality](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a catalogue of possible worlds.
+- [Open histories](docs/public/OPEN_HISTORIES.md): why SS does not entail that there is absolutely only one history, and why this is no argument for many worlds.
+- [Normativity and agency](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility.
+- [Relations, absence, chance and levels](docs/public/RELATIONS.md): Bradley's regress, absolute nothing, negative facts, chance, composition, causal exclusion, emergence and grounding.
+- [Mathematics](docs/public/MATHEMATICS.md): abstraction, mathematical necessity and the applicability of mathematics.
 
 ## Verify
 
@@ -36,10 +36,10 @@ python -B research/verification/open_histories_check.py
 python -B research/verification/verify_public.py
 ~~~
 
-No package installation, external dataset, account or service is required for local checks. See [reproducibility](docs/public/REPRODUCIBILITY.md) for additional model checks, clean reconstruction and CI. Finite checks are not proofs of general claims.
+No package, dataset, account or service is required. See [reproducibility](docs/public/REPRODUCIBILITY.md) for the remaining suites, archive reconstruction and CI. Finite checks are not proofs of general claims.
 
 ## Licensing
 
 Copyright © 2026 Yaroslav Vyacheslavovich Smirnov (Смирнов Ярослав Вячеславович).
 
-Software and configuration: [MIT](LICENSE). Research text, documentation and metadata: [CC BY 4.0](LICENSE-CONTENT.md). Third-party materials retain their respective rights holders’ terms; see [NOTICE.md](NOTICE.md). These licenses are active. The owner authorized open publication at [yariksmir-arch/q-exclusion](https://github.com/yariksmir-arch/q-exclusion) on 2026-10-16. The repository was subsequently updated, including Open Historical Multiplicity on 2026-10-28. These are publication-history dates, not new license grants; the existing licenses remain in effect. Operational publication authorization is separate from recipients’ rights under the licenses.
+Software and configuration: [MIT](LICENSE). Research text, documentation and metadata: [CC BY 4.0](LICENSE-CONTENT.md). Third-party materials keep their own terms; see [NOTICE.md](NOTICE.md).
