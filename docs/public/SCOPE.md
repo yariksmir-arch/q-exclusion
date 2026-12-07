@@ -10,7 +10,7 @@ Some objections contest SS itself; others contest whether a particular model is 
 
 **The explanatory gap.** Explaining discrimination, control and report can leave phenomenal character unintelligible ([Chalmers 1995](https://consc.net/papers/facing.pdf)). SS supplies no deduction of felt character from a behaviour table. It holds that the gap does not mark an ontological remainder. A remaining explanatory task must name its contrast, such as colour composition or unpleasantness, and say what the proposed account leaves unexplained. An account of report does not settle that task. Nor does an unmet demand to "add phenomenality" create a further task once the named differences and dependencies have been explained. Experience remains the primary access, not an output to be derived from a presupposed nonphenomenal layer.
 
-**Russellian monism and the necessary ground.** A categorical basis may be proposed to explain why relational and dispositional descriptions leave phenomenal character out (Chalmers 2002, [§11](https://consc.net/papers/nature.html)). A basis allowed to vary with organization fixed is an added commitment; Q diagnoses its extra content relative to that account, not its incoherence. The strong version makes the basis necessarily connected to the experienced differences and treats it as their constitutive ground. Here Q-factorization holds and decides nothing, and the label "Russellian" settles nothing either. If the basis has qualitative content of its own, the dispute is about which relations obtain. If it adds a ground without content, SS excludes it. The full reply, with its premises and the positions that reject them, is in [the argument](ARGUMENTS.md#against-a-necessary-ground). Together with haecceitism and primitive grounding, it marks where SS is most directly contested.
+**Russellian monism and the necessary ground.** A categorical basis may be proposed to explain why relational and dispositional descriptions leave phenomenal character out (Chalmers 2002, [§11](https://consc.net/papers/nature.html)). A basis allowed to vary with organization fixed is an added commitment; Q diagnoses its extra content relative to that account, not its incoherence. The strong version makes the basis necessarily connected to the experienced differences and treats it as their constitutive ground. Here Q-factorization holds and decides nothing, and the label "Russellian" settles nothing either. If the basis has qualitative content, the dispute is whether that content consists in its similarities, contrasts and dependencies or is prior to them. If it adds a ground without further content, SS excludes it. The full reply, with its premises and the positions that reject them, is in [the argument](ARGUMENTS.md#against-a-necessary-ground). Together with haecceitism and primitive grounding, it marks where SS is most directly contested.
 
 **Thin structure and Newman's objection.** Bare cardinality, arbitrary tables and isomorphism do not establish substantive content ([Newman 1928](https://doi.org/10.1093/mind/XXXVII.146.173)). Predicate arity does not repair this. The [two audit questions](OVERVIEW.md#content-and-grounds) ask what content is asserted and on what grounds it is attributed to the subject matter. Operations and interactions can supply grounds in particular cases; they are not prerequisites for a felt difference to have content. Transport preserves specified content but does not establish its adequacy. The insufficiency of thin structure calls for justified relations, not a nonstructural bearer. See [the worked example](EXAMPLES.md#what-makes-a-capacity-substantive).
 
@@ -41,19 +41,19 @@ The mathematics and general-metaphysics applications report that, in the cases e
 
 ## Status of open questions
 
-Unfinished science is not unfinished philosophy. Four kinds of open question are kept apart:
+Unfinished science is not unfinished philosophy, and a live philosophical dispute is not an internal defect. Four kinds of open question are kept apart:
 
 1. a substantive task for a particular scientific or mathematical model;
 2. a limitation of an existing formal construction;
 3. an objection to SS from a rival position;
-4. a foundational task of SS itself.
+4. an unresolved problem within SS itself: an inconsistency, or a step the position needs but lacks.
 
-Questions of the first two kinds are not, by themselves, debts of SS. A question already examined is not reopened merely because its scientific content is not exhausted.
+Questions of the first two kinds are not, by themselves, debts of SS. Objections of the third kind must be answered on their merits, but the existence of rival positions is no evidence of the fourth. Developing SS's own arguments further is ordinary philosophical work, distinct from all four. A question already examined is not reopened merely because its scientific content is not exhausted.
 
 | Question | Kind | Status |
 |---|---|---|
-| Defence of P1 (distinctness requires a difference) and P3 (relation and relata as articulations of one determinacy) | 4 | The central foundational work of SS. The [argument](ARGUMENTS.md#against-a-necessary-ground) states it; haecceitism, primitive grounding and revelation views contest it |
-| Primitive grounding, primitive distinctness, revealed intrinsic natures | 3 | The live rival positions. They reject P1, P3 or the Case 1 step rather than a consequence of them |
+| Further defence of P1, P3 and the Case 1 step | Development of the argument | The [argument](ARGUMENTS.md#against-a-necessary-ground) is stated; like any philosophical argument it can be strengthened, without this marking an internal gap |
+| Haecceitism, primitive grounding, revealed categorical natures | 3 | Live rival positions. They deny P1, P3 or the Case 1 step rather than a consequence of them |
 | Particular content of experience: colour composition, unpleasantness, organization of the field | 1 | Research into specified differences and dependencies; no further demand to add phenomenality ([objections](#strong-objections)) |
 | Relational Mary, Novel Experience, Lonely Experience | 1 and 3 | Acquisition, stability and the counting unit are kind 1; an argument for nonrelational constitution is kind 3 ([comparison](PHENOMENAL_STRUCTURALISM.md)) |
 | Quantum probability, the Born rule | 1, with the core's restriction (2) | Physics supplies the probabilistic relations; irreducible probability is not a remainder ([chance](RELATIONS.md#chance)) |
@@ -64,4 +64,4 @@ Questions of the first two kinds are not, by themselves, debts of SS. A question
 | Modality, mathematical necessity | 1, plus methodology | Warrant for particular capacities and correspondences; reliability of formally motivated discovery |
 | Implementation beyond supplied grammars; mechanized proofs | 2 | Formal and engineering limits of the present constructions |
 
-No other foundational problem has been identified. That covers the questions examined; it does not prove that none can arise.
+No problem of the fourth kind has been identified in the questions examined. This is not a claim that the foundations are closed; further argument may expose one.
