@@ -13,7 +13,7 @@ def main():
     for name in (
         'control_pass_regression.py',
         'semantic_roles_check.py',
-        'articulation_check.py',
+        'factorization_check.py',
         'question_definability_check.py',
         'incidence_bounds_check.py',
         'transport_scope_check.py',

@@ -8,11 +8,7 @@
 
 ## PROP EA-A1 — record and update applications (KNOWN)
 
-Assume declared support S, descended functional record r:S→L and target h:S→Y. Then h factors through im r iff ker r⊆ker h, uniquely on that image (CRS1/2, AI1). For a partial update u:S⇀S, a partial update on im r with bar_u r=r u exists iff dom u is r-saturated and r u is constant on each enabled r-fibre (T0.4, CMQ7). Implementing either factor additionally requires an available decoder/update route (AI7, RR4–7).
-
-Proof: necessity follows by applying the alleged factor to equal record values, including definedness. Conversely equal values specify one output and one domain flag, independent of a witnessed preimage. This is an application of existing factorization, not a renamed new theorem.
-
-Failure witnesses: r constant and h(0)=0,h(1)=1 blocks sufficiency; identity r with no read route factors mathematically but is unavailable; r(0)=r(1) with u enabled only at 0 blocks domain descent; on {a,b,c}, r=(0,0,1), u(a)=a,u(b)=c blocks update descent. Retaining just one support point hides failures; expansion requires rechecking CRS10. Unbounded carriers do not inherit finite encoding bounds.
+Records and partial updates in these models factor exactly as stated in [AI1 and AF2](FACTORIZATION.md#af--what-articulation-names): sufficiency is kernel inclusion, update descent needs a saturated domain and fibre-constant outputs, and implementation additionally needs an available route (AI7, RR4–7). Support expansion requires rechecking CRS10; unbounded carriers do not inherit finite encoding bounds.
 
 ## CM EA-M1 — static closed and fully transparent controls
 
@@ -24,7 +20,7 @@ X={00,01,10,11}; the sole source observation is a. Any new classifier d(a), howe
 
 ## CM EA-M3 — new access without reusable retention
 
-A one-shot gate reads b on X={0,1}² and then resets the sole record to blank and disables itself. A transient readout distinguishes b, but no later record-only decoder recovers it. If a downstream receiver stores the output, that receiver is an added retention channel in the joint signature. Novel enabled access does not imply reusable articulation.
+A one-shot gate reads b on X={0,1}² and then resets the sole record to blank and disables itself. A transient readout distinguishes b, but no later record-only decoder recovers it. If a downstream receiver stores the output, that receiver is an added retention channel in the joint signature. Novel enabled access does not imply a reusable record.
 
 ## CM EA-M4 — supplied self-maintenance and repertoire change
 
@@ -69,15 +65,4 @@ For a nonorthogonal pair, apparatus records coincide up to the relevant trivial 
 
 A concrete cost witness: start |+⟩⟨+|, retain coherence as the task, and record Z by projective dephasing. The source becomes I/2, and an X+ test changes from probability 1 to 1/2. In the Z-diagonal sector the same recording preserves the source and can yield reusable classical records. The incompatibility concerns coherence versus this record channel; it does not say that every public record destroys quantum organization. Protecting one encoded subsystem while reading a specified error syndrome needs a separately supplied code and correctable error class; no universal secrecy condition follows.
 
-## Kill-test verdicts
-
-| Alternative | Verdict against a universal strong thesis |
-|---|---|
-| Static, fully closed | EA-M1 refutes necessary repertoire growth |
-| Classical learning, full internal access | EA-M1 refutes necessary hiddenness and destructive disclosure |
-| New classifiers, fixed interactions | EA-M2 refutes new source distinctions from relabelling |
-| New articulation without storage | EA-M3 refutes automatic reuse |
-| Self-maintenance with changed enabled repertoire | EA-M4 supports the limited mechanism under supplied construction/resources |
-| Additional access with organization cost | EA-M5 and EA-Q1 support conditional incompatibility; zero-cost and commuting controls defeat universality |
-
-The executable fixtures in [finite checks](verification/endogenous_check.py) check these finite tables, ablations, transported labels, classical access and exact rational quantum matrices. They do not certify general proofs or physical realizability.
+EA-M1 refutes necessary repertoire growth, hiddenness and destructive disclosure; EA-M2 refutes new source distinctions from relabelling; EA-M3 refutes automatic reuse; EA-M4 supports the limited mechanism under supplied construction and resources; EA-M5 and EA-Q1 support only conditional incompatibility. The executable fixtures in [finite checks](verification/endogenous_check.py) check these finite tables, ablations, transported labels, classical access and exact rational quantum matrices. They do not certify general proofs or physical realizability.

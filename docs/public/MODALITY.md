@@ -14,15 +14,15 @@ For a declared nonempty comparison class, a proposition is compatible when it ha
 
 ## Articulation and what it describes
 
-A written sentence, a simulation run or an instrument record is itself produced in relations. That occurrence alone does not transfer its represented properties to what it describes. The distinction must be grounded in the case: record production and use, execution rules, correction procedures or interventions can establish it. In some institutional or computational cases, producing an articulation can itself participate in the relation being studied. A simulation of a locked door opening supplies an implemented simulation; evidence that the door can open is a separate matter. Conversely, an incomplete simulation is not evidence that the omitted hinge makes no difference.
+A written sentence, a simulation run or an instrument record is itself produced in relations. That occurrence alone does not transfer its represented properties to what it describes. The distinction must be grounded in the case: record production and use, execution rules, correction procedures or interventions can establish it. A simulation of a locked door opening supplies an implemented simulation; evidence that the door can open is a separate matter. Conversely, an incomplete simulation is not evidence that the omitted hinge makes no difference.
 
-An articulation's occurrence introduces no distinguished global world or primitive marker of actuality, and a human reading is one form of articulation, not a condition of substantive difference. SS neither requires exhaustive articulation nor promises eventual discovery or an evaluator with access to every truth. The Q-test asks whether a particular attribution remains invariant when forgotten details vary; a failure shows that the account lacks content. That a modal difference, where it obtains, is a substantive difference of organization is SS's claim, not the test's, and it certifies no particular account as complete.
+An articulation's occurrence introduces no distinguished global world or primitive marker of actuality, and a human reading is one form of articulation, not a condition of substantive difference ([articulation](OVERVIEW.md#determinacy-access-and-articulation)). That a modal difference, where it obtains, is a substantive difference of organization is SS's claim, not the Q-test's, and it certifies no particular account as complete.
 
 ## Counterfactuals without a completed world catalogue
 
 The circuit example supports a conditional because its response relation was supplied. Simply restricting records to cases with first bit 0 is conditioning, not a physical intervention. A claim about forcing that input requires a justified process or intervention rule and a statement of what it preserves. Different rules can yield different answers. SS supplies no universal similarity ranking, nearest-world selector or inference from observed correlation to causal dependence.
 
-Concrete possibilities need not jointly assemble into one total history. Pairwise compatible constraints can fail jointly. No articulation, merely by occurring, establishes that it exhausts reality or closes what can be articulated. No catalogue of all possibilities is postulated.
+Concrete possibilities need not jointly assemble into one total history. Pairwise compatible constraints can fail jointly. No catalogue of all possibilities is postulated.
 
 ## Connections and differences
 
