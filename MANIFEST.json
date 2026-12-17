@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_commit": "6eca78344c73ca6b3e5cd63585a7b2db1fa6cbbe",
+  "source_commit": "b62a1c72b75c9cce1a66902f7e96cd298263d224",
   "licensing_status": "ACTIVE",
   "release_authorized": true,
   "publication_and_push_authorized": true,
@@ -160,8 +160,8 @@
     },
     {
       "path": "docs/public/OVERVIEW.md",
-      "bytes": 12979,
-      "sha256": "1027be79a85e4f3fc22fb42a9ec8f928ebe212d426ec5332926f2eb11030e6bb",
+      "bytes": 12592,
+      "sha256": "f27a6eb6aed643bc32e0e69a9a7cc8760127dfd17751c82c056e1b4e725c21f5",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -182,8 +182,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 22204,
-      "sha256": "dcb37339dc74c0aabe7d32610b71c3beff29c3d2ef037e224a55a2cdd136fbdb"
+      "bytes": 22326,
+      "sha256": "c25bb2bb320e938b96f44d207d85447305589ceb896ab66fdf3e5d7e4f0521cf"
     },
     {
       "path": "docs/public/REPRODUCIBILITY.md",
@@ -340,8 +340,8 @@
     },
     {
       "path": "research/CORRELATION_IDENTITY_MODEL_ZOO.md",
-      "bytes": 2580,
-      "sha256": "0fdfe0ee3a6d4b24b73ba8a53e7ed460a1b260d5d9d9dc65a0a1874469871efa",
+      "bytes": 2707,
+      "sha256": "4e9f9aac0da371e283984cf3a5b4486af1b37bdf2b6321ca0f35208eb9520add",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -349,8 +349,8 @@
     },
     {
       "path": "research/CORRELATION_IDENTITY_THEORY.md",
-      "bytes": 7919,
-      "sha256": "a1ab3990f70cab9f787fea0dfd89f94a0106914cace0574bbd0130458b26c278",
+      "bytes": 8123,
+      "sha256": "768e2ee46cfc3d5b50dc81a6b6d83effdb3e9823da1d374ac202c49ea7e1e55c",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -376,8 +376,8 @@
     },
     {
       "path": "research/FACTORIZATION.md",
-      "bytes": 17147,
-      "sha256": "94cb67a20cc35315df0e7ab92f4b9a306b76999444e5e6e00615eee01425d820",
+      "bytes": 16840,
+      "sha256": "15cdedff2cc30d4647c3145916609c486b80e3258f8b582ffee8416f9916fdbc",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -664,8 +664,8 @@
     },
     {
       "path": "research/regression/factorization_check.py",
-      "bytes": 14075,
-      "sha256": "0b3bdd214c2c5ca4448bec79ead687b8e266435cc0c4a95528f368b8b1a94973",
+      "bytes": 15330,
+      "sha256": "2a7ec53c927b1166c67a3bebc50eb619414e973299837e14e690389c9099f5ff",
       "license": "MIT",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -673,8 +673,8 @@
     },
     {
       "path": "research/regression/finite_regression.ps1",
-      "bytes": 60857,
-      "sha256": "655b74df5292d02fc0673c402ee5da035dd369de8cd55a57268e3657272ac2d2",
+      "bytes": 60903,
+      "sha256": "f0a65f0716d62002de3bfad7b99c4a1d78fea7ad982f2b706ec2e94cc84509c7",
       "license": "MIT",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -800,7 +800,7 @@
   ],
   "source_commit_scope": "Public parent commit; per-file hashes identify this editorial payload.",
   "editorial_candidate_status": "APPROVED_FOR_PUBLICATION",
-  "authorization_scope_note": "The owner requested a comprehensive editorial pass of the public corpus and authorized commit and push after independent audit and successful verification (2026-12-07).",
+  "authorization_scope_note": "The 2026-12-07 editorial approval below applies to that earlier pass. The current request covers targeted corrections to articulation, co-reference examples and their checks.",
   "editorial_approval": {
     "approved": true,
     "recorded_at_utc": "2026-12-07T00:00:00+00:00",

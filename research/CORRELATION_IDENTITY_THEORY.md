@@ -73,7 +73,7 @@ irreflexive but need not be transitive.
 on yes gives `equiv_T`, universal agreement on no gives `#_T`, and disagreement
 gives the third case.  The first relation is the intersection of nonempty many
 equivalence relations.  A three-slot completion class allowing only the
-partitions `ab|c`, `a|bc`, and `a|b|c` has `a #_T c` and `c #_T b`, but not
+partitions `ab|c` and `a|b|c` has `a #_T c` and `c #_T b`, but not
 `a #_T b`, proving the final qualification.
 
 **THM CI6 (joint-gluing criterion).** Let `P` be a finite set of requested
@@ -82,7 +82,10 @@ admitted exactly when some one `J in mathfrak J(T)` satisfies every literal in
 `P`.  Pairwise satisfiability of the literals is necessary but not sufficient.
 
 *Proof.* This is the definition of conjunction under one equivalence relation.
-CI-CM7 supplies the strict counterexample.
+In [CI-CM7](CORRELATION_IDENTITY_MODEL_ZOO.md) any two of the three
+pairwise inequalities hold together, but all three would require three
+blocks. The intersection of the admissible equivalences thus has three
+singleton classes and is itself inadmissible.
 
 ## 3. Refinement and transport
 

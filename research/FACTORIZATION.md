@@ -1,9 +1,7 @@
 # Factorization, access and the word "articulation"
 
-Status: KNOWN mathematics plus one `RECOGNITION THEOREM` (AF) on what the
-word "articulation" contributes; no core change or new primitive. Replaces the
-former articulation calculus and model zoo; labels AI1–AI7 are kept. Check:
-`python -B research/regression/factorization_check.py` (stdlib), 7975
+Status: applications of known mathematics (AF1–AF4, AI1–AI7).
+Check: `python -B research/regression/factorization_check.py` (stdlib), 7995
 separately counted assertions; kernel and rational checks exact, entropy
 checks in floats (tolerance 1e-10). Fixture maps are not available probes.
 
@@ -24,16 +22,11 @@ repertoire is inferred from interpretation.
 
 **DEFINITION AF-D (descriptive, not core).** An *articulation* is a specified
 relation (record, readout, report, concept, theory or measurement) considered
-for what it retains of a declared support. It is not a primitive. Every
-explanatory use of the word in this corpus is carried by one of three
-existing items:
+for what it retains of a declared support. Three questions suffice here.
 
-1. *what it retains*: the factorizations it admits (AI1; partial maps AF2;
-   set-valued processes BCS3; stochastic maps, garbling order);
-2. *whether it is available*: a realizing route in a declared grammar (AI7,
-   RR4–7);
-3. *whether it adds distinctions*: a change of support or interface (AI2,
-   EA-A3, CC5–7), which is not a factorization (AF4).
+1. Which distinctions does it retain (AI1, AF2)?
+2. Which procedures can produce and use it (AI7, RR4–7)?
+3. What changes when the repertoire or support changes (AF4, EA-A3, CC5–7)?
 
 There is no universal split between articulating and articulated: a record is
 a declared port of one composed process (AI-D4) whose output can enter further
@@ -105,24 +98,27 @@ For uniform pairs with A=i, the target j factors through w and not through v.
 Factorization of a result does not fix the organization realizing it;
 retention, reuse and cost (EA-M3, EA-M5) are further relations, not a residue.
 
-**NO-GO AF4 — construction is not a factorization of the old support.**
-Every downstream map satisfies ker A⊆ker(B∘A) (AI2), so no processing of an
-output adds distinctions. Refinement needs a new probe, and a changed support
-or interface can give quotients incomparable with the old ones (EA-A3;
-competing families below). A construction can be represented as a
-factorization only of an enriched support that already contains the new
-distinctions; the passage from the old support to it is the change of AF-D
-item 3. Q-audit: requiring one fixed support to represent every construction
-would need a carrier of all future distinctions, a global completion excluded
-by the frozen core; the enriched-support representation imports no Q but no
-longer presents construction as factorization of what was given. Hence new
-access (EA-M4: the immediate repertoire changes, the full contextual closure
-does not) differs from new content (the closure quotient changes; `NEW THEORY
-REQUIRED` relative to the old account).
+**NO-GO AF4 — limits of processing a record.** Fix a finite support, a
+nonempty family of executable single-run records (total deterministic maps)
+and unrestricted decoding. A target may factor through (i) a specified
+member A, (ii) some member, or (iii) the tuple of all records.
+(i) implies (ii), and projection gives (ii) ⇒ (iii). Processing A alone cannot
+split its fibres (AI2). On the four bit pairs, let A read the first bit and a
+second record read the other. The second bit satisfies (ii) but fails (i).
 
-**Verdict.** "Articulation = factorization" holds for what an articulation
-retains (AF1; AF2 in the appropriate category) and fails for how it is
-realized (AF3) and for construction relative to a given support (AF4).
+For [CI-CM7](CORRELATION_IDENTITY_MODEL_ZOO.md), take the three wirings as
+inputs. One run tests just one pair of contacts for connection. Each test
+singles out one wiring, so any binary question chosen in advance can be
+answered by a test, its negation or a constant. Identifying the wiring
+satisfies (iii) but fails (ii). Allow two different tests on the same
+unchanged wiring and retain both results. Now (ii) holds for identification
+although the tuple kernel is unchanged.
+
+A readout failing (iii) separates previously indistinguishable inputs.
+Compare different supports through [EA-A3](ENDOGENOUS_MODELS.md#prop-ea-a3--comparison-across-interfaces-known).
+AF3 shows why a result alone need not identify its implementation. The
+transitions themselves descend when domains and output classes are
+invariant on input classes (T0.4, [DCS3–4](CONTROL_THEORY.md)).
 
 ## Static and operational sufficiency
 
@@ -242,7 +238,7 @@ codomain distinctions. Self, agency and consciousness supply no theorem here.
 | Carrier vs target | F=(0,0,1), p=(.25,.25,.5) | Uniform target, nonuniform carrier |
 | Presentation | All 24 permutations of four inputs | Factor verdicts and entropies unchanged |
 
-The AF1–AF3 witnesses are stated with their results above and executed by the same check.
+The same check exercises the AF1–AF4 witnesses.
 
 Exhaustive blocks: all partitions and binary targets on 1–4 points (290 kernel
 tests, 1534 static-quotient comparisons); 868 partition/target/probability

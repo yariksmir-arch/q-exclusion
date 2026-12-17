@@ -251,9 +251,31 @@ def scope_audit():
     destroyed = tuple(zip((None,) * 4, first))
     check(tuple(v[1] for v in retained) == tuple(v[1] for v in destroyed), 'same_record_projection')
     check(factors(retained, second) and not factors(destroyed, second), 'organization_differs')
-    # AF4: no downstream map refines; a refinement needs a new probe on the support.
+    # AF4: distinguish a specified record, some executable record, and their profile.
     for b in partitions(2):
         check(kernel(first) <= kernel(tuple(b[v] for v in first)), 'no_downstream_refinement')
+    check(not factors(first, second) and factors(second, second), 'other_record')
+
+    # CI5: c is separated from both a and b, which can coincide.
+    ab_c, a_b_c = (0, 0, 1), (0, 1, 2)
+    possible = kernel(ab_c) | kernel(a_b_c)
+    check((0, 2) not in possible and (2, 1) not in possible and (0, 1) in possible,
+          'forced_distinct_nontransitive')
+
+    # CI-CM7: kernels on contacts and kernels on wirings have different types.
+    wirings = [w for w in partitions(3) if len(set(w)) == 2]
+    check(len(wirings) == 3 and all(not factors(w, a_b_c) for w in wirings),
+          'two_groups_only')
+    check(frozenset.intersection(*(kernel(w) for w in wirings)) == kernel(a_b_c),
+          'forced_identity_not_admissible')
+    probes = [tuple(w[i] == w[j] for w in wirings) for i in range(3) for j in range(i)]
+    for target in product(range(2), repeat=3):
+        check(any(factors(p, target) for p in probes), 'binary_question_in_advance')
+    check(not any(factors(p, wirings) for p in probes), 'no_single_identifying_record')
+    profile = tuple(zip(*probes))
+    check(factors(profile, wirings), 'profile_identifies')
+    for p, q in permutations(probes, 2):
+        check(kernel(tuple(zip(p, q))) == kernel(profile), 'two_reads_identify')
 
 
 if __name__ == '__main__':
