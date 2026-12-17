@@ -1,4 +1,4 @@
-"""Optional Stream42 finite witnesses; counts independent of baseline suites.
+"""Factorization and access witnesses (FACTORIZATION.md); counts independent of baseline suites.
 
 Exact kernel assertions, floating-point entropy sanity checks (not formal proof).
 No probability is generated from profiles, and no function is deemed available
@@ -11,6 +11,7 @@ if not __debug__:
 from collections import defaultdict
 from itertools import product
 from itertools import permutations
+from fractions import Fraction
 from math import log2, isclose
 
 COUNTS = defaultdict(int)
@@ -189,9 +190,98 @@ def witnesses():
         check(isclose(conditional(f,a,p),conditional(second,first,uniform),abs_tol=1e-10), 'probability_transport')
 
 
+def scope_audit():
+    """Where 'articulation = factorization' holds and where it needs more (AF1-AF4)."""
+    # AF1: maps from one support. A factor through a exists iff ker a <= ker b;
+    # a relabelling bijection exists iff the kernels are equal (brute force, not AI1).
+    for n in range(1, 5):
+        for a in partitions(n):
+            for b in partitions(n):
+                ia, ib = sorted(set(a)), sorted(set(b))
+                found = [d for d in product(ib, repeat=len(ia))
+                         if all(d[ia.index(a[i])] == b[i] for i in range(n))]
+                check(bool(found) == (kernel(a) <= kernel(b)), 'span_factor_iff_kernel')
+                check(len(found) <= 1, 'span_factor_unique')
+                bij = [d for d in found if len(set(d)) == len(d) == len(ib)]
+                check(bool(bij) == (kernel(a) == kernel(b)), 'span_relabel_iff_equal_kernel')
+    # AF2 relation: a->{1}, b->{1,2}, c->{2}. Single outcomes determine only constants,
+    # yet the set-valued image separates all three (BCS3 powerset-image descent).
+    rel = ({1}, {1, 2}, {2})
+    for f in product(range(2), repeat=3):
+        by_outcome = all(len({f[i] for i in range(3) if z in rel[i]}) == 1 for z in (1, 2))
+        check(by_outcome == (len(set(f)) == 1), 'relation_outcome_partition_trivial')
+    check(len({frozenset(r) for r in rel}) == 3, 'relation_image_injective')
+    check({frozenset(i for i in range(3) if z in rel[i]) for z in (1, 2)}
+          == {frozenset({0, 1}), frozenset({1, 2})}, 'relation_cover_not_partition')
+    # Unrestricted Rel: a partial decoder discarding v separates x,y; outcome v does not.
+    rx, ry, dec = {'u', 'v'}, {'v', 'w'}, {'u': {0}, 'w': {1}, 'v': set()}
+    compose = lambda r: set().union(*(dec[z] for z in r))
+    check(compose(rx) == {0} and compose(ry) == {1} and 'v' in rx & ry, 'rel_partial_decoder')
+    # AF2 stochastic: rows are input distributions; both kernels are equality.
+    h = Fraction(1, 2)
+    zc = ((Fraction(1), Fraction(0)), (h, h))
+    bsc = ((Fraction(3, 4), Fraction(1, 4)), (Fraction(1, 4), Fraction(3, 4)))
+    def garbling(p, q):
+        det = p[0][0] * p[1][1] - p[0][1] * p[1][0]
+        inv = ((p[1][1] / det, -p[0][1] / det), (-p[1][0] / det, p[0][0] / det))
+        g = tuple(tuple(sum(inv[i][k] * q[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+        return g if all(v >= 0 for row in g for v in row) else None
+    for p in (zc, bsc):
+        check(p[0] != p[1] and all(sum(row) == 1 for row in p), 'stochastic_equal_kernels')
+    check(garbling(zc, bsc) is None and garbling(bsc, zc) is None, 'blackwell_incomparable')
+    check(garbling(zc, zc) is not None, 'blackwell_reflexive_control')
+    check(any(zc[0][z] == 0 < zc[1][z] for z in range(2))
+          and not any(bsc[0][z] == 0 or bsc[1][z] == 0 for z in range(2)), 'zero_error_certification')
+    # Minimax guessing: BSC error 1/4; Z-channel error >= 1/3 since (1-a)+2*e1 = 1+b.
+    check(max(bsc[0][1], bsc[1][0]) == Fraction(1, 4), 'bsc_minimax')
+    for a in [Fraction(k, 12) for k in range(13)]:
+        for b in [Fraction(k, 12) for k in range(13)]:
+            e0 = 1 - (bsc[0][0] * a + bsc[0][1] * b)
+            e1 = bsc[1][0] * a + bsc[1][1] * b
+            check(e0 + e1 == 1 - (a - b) / 2 and max(e0, e1) >= Fraction(1, 4), 'bsc_minimax_bound')
+            z0, z1 = 1 - a, h * a + h * b
+            check(z0 + 2 * z1 == 1 + b and max(z0, z1) >= Fraction(1, 3), 'z_channel_bound')
+    grid = [Fraction(k, 12) for k in range(13)]
+    best = min(max(1 - a, h * a + h * b) for a in grid for b in grid)
+    check(best == Fraction(1, 3), 'z_channel_minimax')
+    # AF3: same record factorization, different realizing organizations.
+    x = tuple(range(4))
+    first, second = (0, 0, 1, 1), (0, 1, 0, 1)
+    retained = tuple(zip(x, first))
+    destroyed = tuple(zip((None,) * 4, first))
+    check(tuple(v[1] for v in retained) == tuple(v[1] for v in destroyed), 'same_record_projection')
+    check(factors(retained, second) and not factors(destroyed, second), 'organization_differs')
+    # AF4: distinguish a specified record, some executable record, and their profile.
+    for b in partitions(2):
+        check(kernel(first) <= kernel(tuple(b[v] for v in first)), 'no_downstream_refinement')
+    check(not factors(first, second) and factors(second, second), 'other_record')
+
+    # CI5: c is separated from both a and b, which can coincide.
+    ab_c, a_b_c = (0, 0, 1), (0, 1, 2)
+    possible = kernel(ab_c) | kernel(a_b_c)
+    check((0, 2) not in possible and (2, 1) not in possible and (0, 1) in possible,
+          'forced_distinct_nontransitive')
+
+    # CI-CM7: kernels on contacts and kernels on wirings have different types.
+    wirings = [w for w in partitions(3) if len(set(w)) == 2]
+    check(len(wirings) == 3 and all(not factors(w, a_b_c) for w in wirings),
+          'two_groups_only')
+    check(frozenset.intersection(*(kernel(w) for w in wirings)) == kernel(a_b_c),
+          'forced_identity_not_admissible')
+    probes = [tuple(w[i] == w[j] for w in wirings) for i in range(3) for j in range(i)]
+    for target in product(range(2), repeat=3):
+        check(any(factors(p, target) for p in probes), 'binary_question_in_advance')
+    check(not any(factors(p, wirings) for p in probes), 'no_single_identifying_record')
+    profile = tuple(zip(*probes))
+    check(factors(profile, wirings), 'profile_identifies')
+    for p, q in permutations(probes, 2):
+        check(kernel(tuple(zip(p, q))) == kernel(profile), 'two_reads_identify')
+
+
 if __name__ == '__main__':
     static_entropy_audit()
     operational_audit()
     witnesses()
-    print('ARTICULATION_PASS ' + ', '.join(f'{k}={v}' for k,v in sorted(COUNTS.items())))
-    print(f'OPTIONAL_ARTICULATION_CHECKS={sum(COUNTS.values())}; baseline counts unchanged')
+    scope_audit()
+    print('FACTORIZATION_PASS ' + ', '.join(f'{k}={v}' for k,v in sorted(COUNTS.items())))
+    print(f'OPTIONAL_FACTORIZATION_CHECKS={sum(COUNTS.values())}; baseline counts unchanged')

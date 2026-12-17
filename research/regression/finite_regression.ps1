@@ -743,9 +743,15 @@ Assert-That (Forced-Distinct $ciDistinct 'a' 'b') 'CI-M4 explicit descended dist
 # CI-M6: symmetric matchings remain noncanonical.
 $ciMatchings=@(@{a='ac';b='bd';c='ac';d='bd'},@{a='ad';b='bc';c='bc';d='ad'})
 Assert-That (-not (Forced-Same $ciMatchings 'a' 'c') -and -not (Forced-Same $ciMatchings 'a' 'd')) 'CI-M6 symmetry preserves multiple equally valid matchings'
-# CI-M7: each pair can merge, but no one admissible partition merges all three.
-$ciPair=@(@{a='ab';b='ab';c='c'},@{a='a';b='bc';c='bc'},@{a='ac';b='b';c='ac'},@{a='a';b='b';c='c'})
-Assert-That ((@($ciPair | Where-Object {(Same-Block $_ 'a' 'b') -and (Same-Block $_ 'b' 'c')}).Count -eq 0) -and (@($ciPair | Where-Object {Same-Block $_ 'a' 'b'}).Count -gt 0) -and (@($ciPair | Where-Object {Same-Block $_ 'b' 'c'}).Count -gt 0)) 'CI-M7 pairwise possible identifications need not have one joint gluing'
+# CI-M7: each pair of inequalities has a witness, the triple has none.
+$ciWirings=@(@{a=0;b=0;c=1},@{a=0;b=1;c=0},@{a=0;b=1;c=1})
+$ciPatterns = foreach ($wiring in $ciWirings) {
+  $abDifferent = -not (Same-Block $wiring 'a' 'b')
+  $acDifferent = -not (Same-Block $wiring 'a' 'c')
+  $bcDifferent = -not (Same-Block $wiring 'b' 'c')
+  '{0}{1}{2}' -f [int]$abDifferent, [int]$acDifferent, [int]$bcDifferent
+}
+Assert-That ((($ciPatterns | Sort-Object) -join ',') -eq '011,101,110') 'CI-M7 all pairs of inequalities are feasible but the triple is not'
 # CI-M8: empty completion class does not trigger vacuous verdicts.
 $ciEmpty=@()
 Assert-That (-not (Forced-Same $ciEmpty 'a' 'b') -and -not (Forced-Distinct $ciEmpty 'a' 'b')) 'CI-M8 incoherent extension has no vacuous forced verdict'

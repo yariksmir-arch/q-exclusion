@@ -20,7 +20,7 @@ The canonical runner preserves the original PowerShell suite and its separate Py
 
 | Suite | Command after python -B | Evidence |
 |---|---|---|
-| Canonical Windows replay | research/regression/canonical_regression.py | 178 PowerShell witnesses plus separately counted control, semantic, articulation, question and incidence suites |
+| Canonical Windows replay | research/regression/canonical_regression.py | 178 PowerShell witnesses plus separately counted control, semantic, factorization, question and incidence suites |
 | Preserved Python suites | research/regression/portable_regression.py | Same Python suites plus the four model suites below and semantic-transition controls; open-history controls run separately |
 | Open-history controls | research/verification/open_histories_check.py | Finite witnesses and exhaustive small map checks for record sufficiency, partial updates, retention and relabelling |
 | Construction/maintenance | research/verification/endogenous_check.py | 116 finite assertions; model tables and ablations |

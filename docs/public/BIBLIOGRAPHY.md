@@ -169,3 +169,14 @@ Sources for [Relations, Absence, Chance and Levels](RELATIONS.md). DOIs were res
 | Schaffer, J. (2009), “On What Grounds What,” in D. Chalmers, D. Manley and R. Wasserman (eds.), *Metametaphysics*, Oxford University Press, 347–383; [DOI](https://doi.org/10.1093/oso/9780199546046.003.0012) | Priority structure of grounding; opponent position |
 | Schaffer, J. (2016), “Grounding in the image of causation,” *Philosophical Studies* 173, 49–100 (online 2015); [DOI](https://doi.org/10.1007/s11098-014-0438-1) | Grounding modelled on structural causal models; opponent position |
 | Beckers, S., Eberhardt, F. and Halpern, J. Y. (2020), “Approximate Causal Abstractions,” *Proceedings of UAI 2019*, PMLR 115, 606–615; [text](https://proceedings.mlr.press/v115/beckers20a.html) | Approximate abstraction with an error measure |
+
+## Factorization and articulation
+
+Sources compared in the [factorization note](../../research/FACTORIZATION.md#literature). Blackwell, Hennessy and Milner, and Burris and Sankappanavar are listed above.
+
+| Reference | Use |
+|---|---|
+| Frege, G. (1884), *Die Grundlagen der Arithmetik*, Koebner | §64: abstraction of directions from parallelism, a quotient by an equivalence |
+| Carnap, R. (1928), *Der logische Aufbau der Welt*, Weltkreis | Quasi-analysis from a similarity relation |
+| Goodman, N. (1951), *The Structure of Appearance*, Harvard University Press | Difficulties of quasi-analysis when similarity is not transitive |
+| Abramsky, S. and Brandenburger, A. (2011), “The sheaf-theoretic structure of non-locality and contextuality,” *New J. Phys.* 13, 113036; [DOI](https://doi.org/10.1088/1367-2630/13/11/113036) | Locally consistent sections without a global section |

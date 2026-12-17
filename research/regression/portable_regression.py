@@ -11,7 +11,7 @@ def main():
     root = Path(__file__).resolve().parents[2]
     names = ('control_deterministic_check.py', 'control_branching_check.py',
              'control_continuation_check.py', 'control_protocol_composition.py',
-             'semantic_roles_check.py', 'articulation_check.py',
+             'semantic_roles_check.py', 'factorization_check.py',
              'question_definability_check.py', 'incidence_bounds_check.py',
              'semantic_transition_check.py', 'transport_scope_check.py')
     for name in names:
