@@ -21,6 +21,7 @@ Applications, each with its own stated limits:
 - [Modality and possible worlds](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a completed world catalogue; interpretation conditional on SS.
 - [Open histories](docs/public/OPEN_HISTORIES.md): why SS does not entail absolute historical uniqueness; interpretive permission, not evidence for many worlds.
 - [Normativity, ethics and free will](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility; conditional application using existing theories, without deriving an ethical verdict.
+- [Relations, absence, chance and levels](docs/public/RELATIONS.md): Bradley's regress, absolute nothing, negative facts, interpretations of chance, composition, causal exclusion and emergence; philosophical application that derives no new law or theorem.
 - [Mathematics, abstraction and structural necessity](docs/public/MATHEMATICS.md): abstraction as content-preserving generalization, Wigner's and Steiner's problems of applicability and other hard questions; uses existing factorization results and claims no new theorem.
 
 The [comparison map](docs/public/ARGUMENTS.md#philosophical-neighbours) locates the philosophical wager among its predecessors.

@@ -89,7 +89,7 @@ What remains of Steiner's question is methodological: how reliable are formally 
 - Formally attractive proposals also fail. Minimal SU(5) unification predicted proton decay at rates that searches have excluded (Super-Kamiokande, Abe et al. 2017). A count of successes without the failures does not measure reliability.
 - Criteria such as symmetry, invariance, closure under operations and economy of generators favour content that stays fixed under removed differences and survives adequate translation. These criteria developed through problems, many of them physical (Lakatos 1976; Maddy 2007).
 
-One further question remains: why does this world exhibit these particular constraints, such as these symmetries? It is a substantive physical question about particular organizations. Answering it requires physics, not an extra-structural ground. Asking why the world has any structure at all, with no contrast specified, has no identified content to answer. The surprise of discovery belongs to the investigator's expectations and available routes. It does not reveal the ontological status of what was found.
+One further question remains: why does this world exhibit these particular constraints, such as these symmetries? It is a substantive physical question about particular organizations. Answering it requires physics, not an extra-structural ground. Asking why the world has any structure at all, with no contrast specified, has no identified content to answer; [absolute nothing](RELATIONS.md#absolute-nothing) is the limit of abstraction, not a specified alternative. The surprise of discovery belongs to the investigator's expectations and available routes. It does not reveal the ontological status of what was found.
 
 ## Hard questions revisited
 
