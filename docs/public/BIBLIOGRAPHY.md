@@ -19,6 +19,22 @@ These are primary references and comparisons. The mathematical arguments used he
 
 No literature-wide priority or novelty claim is made. The optional Le Cam deficiency formula uses the normalization stated in INTERFACE_QUESTIONS.md; it is a comparison, not a proved reconstruction theorem.
 
+## The argument for SS
+
+Sources for [the argument against a necessary ground](ARGUMENTS.md#against-a-necessary-ground) and its opponents.
+
+| Reference | Use |
+|---|---|
+| Adams, R. M. (1979), “Primitive Thisness and Primitive Identity,” *Journal of Philosophy* 76(1), 5–26; [DOI](https://doi.org/10.2307/2025812) | Haecceitism: primitive distinctness, rejecting premise P1 |
+| Black, M. (1952), “The Identity of Indiscernibles,” *Mind* 61, 153–164; [DOI](https://doi.org/10.1093/mind/LXI.242.153) | The two-spheres case against identity of indiscernibles |
+| Saunders, S. (2006), “Are quantum particles objects?,” *Analysis* 66(1), 52–63; [DOI](https://doi.org/10.1093/analys/66.1.52) | Weak discernibility through irreflexive relations |
+| Hawley, K. (2009), “Identity and Indiscernibility,” *Mind* 118, 101–119; [DOI](https://doi.org/10.1093/mind/fzn153) | Objection that weak discernibility presupposes numerical distinctness |
+| Fine, K. (1994), “Essence and Modality,” *Philosophical Perspectives* 8, 1–16; [DOI](https://doi.org/10.2307/2214160) | Socrates and his singleton: differences in essence not captured by modal profile |
+| Goff, P. (2017), *Consciousness and Fundamental Reality*, Oxford University Press; [DOI](https://doi.org/10.1093/oso/9780190677015.001.0001) | Russellian monism and the revelation of intrinsic natures; opponent |
+| Worrall, J. (1989), “Structural Realism: The Best of Both Worlds?,” *Dialectica* 43, 99–124; [DOI](https://doi.org/10.1111/j.1746-8361.1989.tb00933.x) | Epistemic structural realism; comparison |
+
+Fine (2012) and Schaffer (2009, 2016), cited under [relations](#relations-absence-chance-and-levels), are the main defenders of grounding as a general explanatory relation.
+
 ## Phenomenal structuralism
 
 These comparisons use the primary texts, including the argument and reply sections; see [the comparison](PHENOMENAL_STRUCTURALISM.md). No article is redistributed.
@@ -33,7 +49,7 @@ These comparisons use the primary texts, including the argument and reply sectio
 
 ## Quantum organizations
 
-Primary texts for the conditional comparison in [Open histories](OPEN_HISTORIES.md#quantum-organizations-and-absolute-exclusivity); no paper is redistributed. Preprint dates below identify the linked versions, not journal publication dates.
+Primary texts for the conditional comparison in [Open histories](OPEN_HISTORIES.md#quantum-organizations); no paper is redistributed. Preprint dates below identify the linked versions, not journal publication dates.
 
 | Reference | Use and reading location |
 |---|---|
