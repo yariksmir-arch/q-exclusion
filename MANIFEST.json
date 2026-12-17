@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_commit": "0b466a6991cfb2a9b3063daf4b3edd717805ea41",
+  "source_commit": "4c3c2991358749fe1d5cd1a6d926f3b95e810901",
   "licensing_status": "ACTIVE",
   "release_authorized": true,
   "publication_and_push_authorized": true,
@@ -88,8 +88,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4283,
-      "sha256": "ba5c961dfe159b8c1cdb3f37bd65df5f2a5b68499093fdc34987bc8f3681cf43",
+      "bytes": 4253,
+      "sha256": "40a070eb5924f6768539738c838c862209f683f1391bc6e954273e3f8af18538",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -97,8 +97,8 @@
     },
     {
       "path": "docs/public/ARGUMENTS.md",
-      "bytes": 5062,
-      "sha256": "4938e55c5460667ca5129087e06db7009bf95ee29991e9f358fa670dc266c03f",
+      "bytes": 5041,
+      "sha256": "ba581363a83bf7686679a172e6dd67a2e2c570c982bae1d298469bad400eeac9",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/public/BIBLIOGRAPHY.md",
-      "bytes": 3425,
-      "sha256": "cb26d937a443d71bf8a6baad2c84bf72b80e297d9a2e3557177a395a133d6815",
+      "bytes": 5167,
+      "sha256": "a5c54843d66f9046fb9cef40fe943f2e03c2db0b5a29109c7dab6b01a2ea3ffe",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -115,8 +115,8 @@
     },
     {
       "path": "docs/public/EXAMPLES.md",
-      "bytes": 3087,
-      "sha256": "603709b8b2ca664e0c6907f9f2989680063b8baf49687e1ae9d8ebe79b73bc3a",
+      "bytes": 6649,
+      "sha256": "d82074d0f7ff6113bcb5acc19d1acaaf260797611b08bf929e1bdcb1e9dbb268",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -128,8 +128,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 9313,
-      "sha256": "59f0fb3295fa4c69c4a6844b381ee5281bd31618811751d971ce40d63ca4079a"
+      "bytes": 9537,
+      "sha256": "d08fdcc58d4f1961fea98cf0b9d3d80a9e99f7d7a6577ccfde65f4deb9d90a6c"
     },
     {
       "path": "docs/public/OPEN_HISTORIES.md",
@@ -137,13 +137,22 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 8772,
-      "sha256": "4ac76c4d11cfab2919e9a9c1b369dc90a26ccc23a83c741d0bfe7c1f84b11f50"
+      "bytes": 8789,
+      "sha256": "667b2bf4d4b6b6bd3efdf6656e2854873886de90d9c3e756c19885470f81dbce"
     },
     {
       "path": "docs/public/OVERVIEW.md",
-      "bytes": 8459,
-      "sha256": "c724cd61722157670d68e11e33eb53af371d9294f9a83a17f6419dea3c696240",
+      "bytes": 9961,
+      "sha256": "58176416257cfc131ec7732d705215cd31c7908e54d1d2ea3e9734f13e4b8555",
+      "license": "CC-BY-4.0",
+      "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
+      "copyright_year": 2026,
+      "origin": "project-material-owner-approved"
+    },
+    {
+      "path": "docs/public/PHENOMENAL_STRUCTURALISM.md",
+      "bytes": 5667,
+      "sha256": "ef8d6e9d05f8918b265a9953b0f00a00a22ae895677b2a41ec06a14fb3a55ed9",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -160,8 +169,8 @@
     },
     {
       "path": "docs/public/RESULTS.md",
-      "bytes": 7006,
-      "sha256": "e8cc874e5970d350ce57b2e179d0e1340106f42c4168e873fb4dcf178612ac11",
+      "bytes": 8389,
+      "sha256": "dcc4dde80511044d6e4a973def7d20fc6c47a072440a5a8c09737b3dbfcd2d9e",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -169,8 +178,8 @@
     },
     {
       "path": "docs/public/SCOPE.md",
-      "bytes": 6951,
-      "sha256": "ad59034e6083e4974a6c7d1e3861cf25e493579ca06f78ca110c6e362797d3a4",
+      "bytes": 8456,
+      "sha256": "29380270ea33bb9c598a86b3090fe9ce2ddf7b1989470335a6a5911beb320b30",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -214,8 +223,8 @@
     },
     {
       "path": "normative/README.md",
-      "bytes": 1800,
-      "sha256": "ca4b231ed7cb9391980e7f6a104135124cf101fecb9ed8afadcd4528971b0089",
+      "bytes": 2760,
+      "sha256": "2d86cac01554875ef941648a18d4a4ba46a0172ab1dfd7d7aaccf471398f5384",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -542,8 +551,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 20414,
-      "sha256": "e200f86479ad098cc4a1412b95f5d0968dd70d9fb8ee0ab15cca4a47813ece69"
+      "bytes": 20673,
+      "sha256": "06c4a93a706991e2e5e6002bcdc25fb13596ca19beeef4ed144ac2a8f2790162"
     },
     {
       "path": "research/interfaces/CONTROLS.md",

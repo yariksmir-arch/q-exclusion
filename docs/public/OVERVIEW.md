@@ -1,18 +1,31 @@
 # Philosophical baseline
 
-**Status: HEUR — philosophical position and explanatory synthesis.** This is the canonical position. The [argument map](ARGUMENTS.md) separates commitments from consequences; [scope and limitations](SCOPE.md) contains the critical objections. Formal proofs use the [declared core](../../normative/01_FROZEN_CORE.md).
+**Status: philosophical position and explanatory synthesis (HEUR).** This page states the adopted position. Formal proofs use the [declared core](../../normative/01_FROZEN_CORE.md).
 
 ## Experience and structural determinacy
 
-Experience is primary access to determinacy: felt differences are a starting point of inquiry. This starting point does not make introspection infallible. Scientific description and immediate experience are different ways of access and articulation. Their comparison requires substantive investigation, rather than a bridge postulated between two independently constituted substances.
+Experience is primary access to determinacy: felt differences are a starting point of inquiry. This does not make introspection infallible. Immediate experience and scientific description are different ways of access and articulation, not two initial ontological categories. Their comparison requires substantive investigation; experience is not reduced to behaviour, reports or an operational interface.
 
-**Structural Sufficiency (SS) is the philosophical wager that there is no additional ontological determinacy beyond the substantive organization of differences and relations, including in phenomenal character.** It rejects a phenomenal remainder stipulated to vary while substantive organization is held fixed. A full philosophical zombie is excluded within this position. This is a consequence of adopting SS, not a proof that rival metaphysics is false.
+**Structural Sufficiency (SS) is the philosophical wager that there is no additional ontological determinacy beyond the substantive organization of differences and relations, including phenomenal character.** It excludes phenomenal variation stipulated to occur with substantive organization held fixed. That conditional consequence is settled within SS; the justification of SS remains contestable.
 
-The reason for the wager is economy of ontological commitment. Differences, relations and their organization already carry substantive content; an alleged further fact needs grounds for being a distinct fact. A gap in a particular theory supplies no such grounds by itself. Economy favours this starting position but cannot settle whether phenomenal character requires a further commitment. That is the strongest challenge to SS.
+The argument for SS asks what substantive work a proposed additional fact does. If it introduces a previously omitted dependence, difference or constraint, it enriches the theory and requires investigation. If it is postulated as a separate fact while substantive organization is held fixed, it is the independent ontological remainder SS excludes. Ontological economy supports this distinction but does not settle the dispute. An opponent may defend an enriched ontology on explanatory grounds; Q alone establishes no superiority of SS. Failure to identify additional content in a current articulation does not establish its absence in general. Organization cannot mean whatever guarantees the desired phenomenal answer: encoding that answer can force factorization without justifying SS. Current physics, neurophysiology and behaviour are resources for inquiry, without being certified to exhaust experience.
 
-SS does not begin with a completed nonphenomenal world which must produce experience. It does not require an exhaustive description of experience established independently of experience, a global structural catalogue, or a final articulation. SS requires neither global accessibility, universal comparability nor a completed picture of relations. Available articulation can remain local, partial and open to extension. Structural determinacy and the completeness of a local description or access repertoire are different claims.
+SS concerns substantive determinacy, not completeness of a description. An unarticulated relational difference may exceed any current account. What SS rejects as a *principled inarticulable residue* is a purported determinate difference placed outside any substantive relational articulation, rather than a difference unavailable to a particular interface. This rejection implies neither eventual discovery nor a completed articulation, and requires no exhaustive nonexperiential account from which experience must be produced.
 
-Here “organization” concerns substantive differences and relations, including interaction, dependence and comparison. Their articulation may be partial; content is not restricted to what is currently articulated or jointly comparable. Organization does not mean “whatever already guarantees the desired phenomenal answer.” SS would be empty under that definition. Adding an uninterpreted phenomenal coordinate makes a formal factorization trivial and supplies no argument for SS. Current physics, neurophysiology and behaviour are substantive resources for investigation, without being assumed to exhaust experience.
+## Content and grounds
+
+Substantive structural determinacy is not a syntactic form. A unary predicate can express substantive relations and constraints; a binary relation can merely disguise an arbitrary label. For a particular claim, the audit asks:
+
+1. **Content:** what difference, relation or constraint is asserted?
+2. **Grounds:** what warrants attributing that content to the subject matter rather than only to its formal representation?
+
+These are questions addressed to a concrete articulation, not new axioms, definitions of existence or a universal checking algorithm. Observability, an independent channel, predicate arity, experimental reproducibility and invariance under arbitrary rewritings are not additional mandatory criteria of content. A primary felt difference need not first have an external measurement procedure. Particular scientific claims still require grounds appropriate to what they assert.
+
+Three levels remain distinct: the content of a claim and grounds for accepting it; mathematical determination relative to a specified theory, checked by Q; and the conditional ontological exclusion of an independent remainder under SS. Bare extensional structure does not supply substantive content. This limitation does not itself require a nonstructural bearer or ground of relations.
+
+## Why universal scope requires no global perspective
+
+SS itself is an articulation within relations. Its universal scope expresses a commitment about determinacy; it does not report an exhaustive survey of relations or a standpoint from which every difference can be compared. The commitment applies to its own formulation too: that formulation gains no exemption from the distinction between an articulation and what it describes. Stating SS neither certifies its truth nor makes the statement a complete description of its subject matter. This is self-application of the adopted commitment, not a further axiom or proof of SS. Its defence must remain open to argument without claiming a global perspective.
 
 ## Four questions that must remain distinct
 
@@ -25,13 +38,13 @@ Here “organization” concerns substantive differences and relations, includin
 
 Q-exclusion addresses the first question. For specified maps U:B⁺→B and F:B⁺→Y, F is determined by retained content exactly when it is constant on U-fibres; the induced factor is unique on im U. A failed test means new content relative to this theory is required. It does not establish the nonexistence of that content. The set-level argument neither proves SS nor supplies an executable discriminator.
 
-The distinction is not verificationism. A difference unavailable through one interface can be established through another or articulated in a richer theory. An opponent's reasons can also be philosophical, including arguments about knowledge or conceivability. They must be assessed on their merits. Neither present inaccessibility nor theoretical underdetermination decides ontology. SS retains a philosophical obligation here: absence of an available comparison does not prove absence of a substantive difference. Q-exclusion therefore supplies no automatic identification of incomparable contents. A formal quotient may equate inputs relative to its stated tests; that scoped equivalence is neither a new cross-interface comparison nor an ontological identity. Incomparability alone also supplies no proof of a difference; that claim needs its own grounds.
+This is not verificationism. A difference unavailable through one interface may be articulated through another or in a richer theory. Missing access establishes neither identity nor difference; both claims need grounds. A quotient equates inputs only relative to its declared tests. It supplies no ontological identity or comparison between otherwise incomparable contents. Philosophical arguments about knowledge or conceivability also deserve assessment on their merits.
 
 ## Local access and independent constraints
 
 **DEFINITION (interpretive terminology).** A perspective is a locally specified operational organization of available discriminations, relations and ways of access. Its dependencies are the specified procedures, readouts, records and usable comparisons. It is a summary role, not a new core object. Technical work uses “operational interface,” “local access,” “discrimination profile” and “available repertoire.”
 
-This role can be described for a measuring instrument. Its definition supplies no consciousness, subject, bearer of experience, psychological viewpoint or independently constituted physical system. Immediate phenomenal access is discussed separately. No collection of all perspectives is assumed.
+This role can be described for a measuring instrument. Its definition supplies no consciousness, subject, bearer of experience, psychological viewpoint or independently constituted physical system. The operational definition does not encompass immediate phenomenal access; this difference in articulation introduces no second ontological layer. No collection of all perspectives is assumed.
 
 Internal and external are relative to selective organization of interactions. Specify ports, intervention domains and supporting record/resource routes first; then test which dependencies mediate the task. External determinacy is constrained through interactions that can correct expectations. A choice of interface cannot arbitrarily choose those outcomes. Independent formation and held-out checks matter: copied reports or an echoing port are insufficient. Jointly usable constraints may fix a target that neither fixes alone. This gives scoped public checking, without absolute provenance or a global completion.
 
@@ -50,3 +63,5 @@ Adopting SS does not supply an absolutely unique history. A claim of absolute hi
 ## Modality
 
 Under SS, modal determinacy has no independently varying remainder beyond substantive organization. Particular theories can articulate compatibility, exclusion, capacities and counterfactual dependence without certifying their own completeness. The occurrence of an articulation supplies no automatic warrant for its described content; missing access establishes no absence of substantive difference. See [SS, modality and possible worlds](MODALITY.md) for examples, objections and comparisons.
+
+Next: [the argument map](ARGUMENTS.md) separates these commitments and their consequences.
