@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_commit": "6d1022d31130da8460eb25e55f4cb2a72fae6de6",
+  "source_commit": "7f8d31663c6f93da1cc9ac2b39cfcc1bd216046f",
   "licensing_status": "ACTIVE",
   "release_authorized": true,
   "publication_and_push_authorized": true,
@@ -88,8 +88,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4900,
-      "sha256": "18a6ce46bcafd494e784a56d466ea49142d6d780d0afa328ed8a7add40cb5efc",
+      "bytes": 4870,
+      "sha256": "070a152685f315e8d9d6223d8ec83698cb2ca1733a76d2b867ae31340f53e7b0",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -155,13 +155,13 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 9559,
-      "sha256": "e6d025f7ff72cae5125e03694802e97d7e893f4955d55613d3ec7dd7bb509ecb"
+      "bytes": 7929,
+      "sha256": "1136bebda17287fed973fc1b6723daf08ba6e0c5211077b887d0b26001f5ecbe"
     },
     {
       "path": "docs/public/OVERVIEW.md",
-      "bytes": 12592,
-      "sha256": "f27a6eb6aed643bc32e0e69a9a7cc8760127dfd17751c82c056e1b4e725c21f5",
+      "bytes": 12560,
+      "sha256": "255734d029c040fca8c62fc74c08ec7d6f2f8ce736286b08f73785796b28afec",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -205,8 +205,8 @@
     },
     {
       "path": "docs/public/SCOPE.md",
-      "bytes": 11701,
-      "sha256": "9598178b86d4eb7121a74797569ba8659fa00a4c309d5dbf4197d909b84b714a",
+      "bytes": 11708,
+      "sha256": "937f87ed002668ea8aa7b5081cf01ac02d8912695d4a8c96f86bad72820d35a3",
       "license": "CC-BY-4.0",
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
@@ -461,8 +461,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 18327,
-      "sha256": "6d3dd183f3c06374ea34bc623a1da251554c74abb5b973c9e7d20f1dbe6d5868"
+      "bytes": 11010,
+      "sha256": "a23acce094a4ae8c119f95b6435507be954b0dddd4320e71aa9989a44fc383fd"
     },
     {
       "path": "research/PREDICTION_FOUNDATIONS.md",
@@ -776,8 +776,8 @@
       "copyright_holder": "Yaroslav Vyacheslavovich Smirnov",
       "copyright_year": 2026,
       "origin": "project-material-owner-approved",
-      "bytes": 4214,
-      "sha256": "8b8b4b8baed97068f6ea3d03a334b134141f315f22fb89b982960862852471b0"
+      "bytes": 5319,
+      "sha256": "ae2db5d58c13bfefb5f3b540cc68b2ad0039afc5277b727dca56417ca3f89738"
     },
     {
       "path": "research/verification/reproduce_archive.py",

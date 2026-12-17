@@ -21,7 +21,7 @@ Applications, each self-contained:
 
 - [Phenomenal structuralism](docs/public/PHENOMENAL_STRUCTURALISM.md): comparison with structuralist consciousness research; the Mary, novel-experience and lonely-experience objections.
 - [Modality](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a catalogue of possible worlds.
-- [Open histories](docs/public/OPEN_HISTORIES.md): why SS does not entail that there is absolutely only one history, and why this is no argument for many worlds.
+- [Open histories](docs/public/OPEN_HISTORIES.md) asks what makes a history one and whether counting histories can count observers.
 - [Normativity and agency](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility.
 - [Relations, absence, chance and levels](docs/public/RELATIONS.md): Bradley's regress, absolute nothing, negative facts, chance, composition, causal exclusion, emergence and grounding.
 - [Mathematics](docs/public/MATHEMATICS.md): abstraction, mathematical necessity and the applicability of mathematics.

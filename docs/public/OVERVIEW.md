@@ -61,7 +61,7 @@ The same question is put to each domain: once the concrete relations are taken i
 
 - **Experience.** Particular contrasts such as colour composition or unpleasantness are research tasks. No additional property of phenomenality is owed after them ([phenomenal structuralism](PHENOMENAL_STRUCTURALISM.md)).
 - **Modality.** Possibility, necessity and counterfactual dependence articulate actual relations and constraints. They have no modal ground beyond them, whether free-floating or necessary ([modality](MODALITY.md)).
-- **History.** SS does not supply an absolutely unique history. That claim needs its own structural grounds, and withholding it requires neither many worlds nor branch probabilities ([open histories](OPEN_HISTORIES.md)).
+- **History.** What connects events can individuate a history even when its records are lost. [Historical unity](OPEN_HISTORIES.md) needs grounds at each scale. SS fixes no absolute count.
 - **Normativity.** Function, reasons and responsibility keep their substantive questions. No normative determinacy beyond substantive relations is added, and no ethical verdict is derived ([normativity](NORMATIVITY.md)).
 - **General metaphysics.** Unity, absence, chance, composition, levels, emergence and grounding add no further fact once their concrete relations are taken into account ([relations](RELATIONS.md)).
 - **Mathematics.** Necessity is the form of dependence within an organization. There are no abstract objects or necessity-makers beyond relational content, including necessarily existing ones ([mathematics](MATHEMATICS.md)).

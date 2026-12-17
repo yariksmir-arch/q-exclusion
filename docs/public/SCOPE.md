@@ -32,7 +32,7 @@ Incidence determines neither a metric nor spacetime. Quantum record examples ass
 
 Each application states its own limits. Four of them are easily misread.
 
-- **Open histories** is a permission, not evidence for many worlds. No totality of worlds, history count, boundary or branch probability is inferred, and relational order is not automatically time.
+- **Open histories.** Evidence for one historical process need not settle how many histories there are in all. SS supplies no inventory of worlds, branch probability or automatic reading of order as time.
 - **Modality** needs warrant for particular capacities and counterfactual dependencies. An articulation's occurrence does not establish its content, and conditioning is not intervention.
 - **Mathematics.** Universality is relative to an abstraction, determinacy is not accessibility, and unlimited development is not a completed totality. Whether statements independent of ZFC have definite truth values is left open.
 - **General metaphysics.** SS proves neither that something exists necessarily nor that the world is deterministic or indeterministic. It derives no interpretation of quantum probability, and it denies none of the real asymmetries of determination, causation and organization.

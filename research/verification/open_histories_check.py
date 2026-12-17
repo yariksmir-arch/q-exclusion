@@ -30,7 +30,35 @@ def exact_update_exists(m, a):
     return False
 
 
+def check_history_examples():
+    pairs = list(itertools.product((0, 1), repeat=2))
+    report = {(x, y, x ^ y) for x, y in pairs}
+    instruction = {(x, x ^ p, p) for x, p in pairs}
+    assert report == instruction
+    conditioned = {(x, y) for x, y, p in report if p == 0}
+    force_report = {(x, y) for x, y in pairs}
+    force_instruction = {(x, x ^ 0) for x, _ in pairs}
+    assert conditioned == force_instruction < force_report
+
+    # Execute, or keep the same instruction without executing it.
+    kept = pairs * 2
+    produced = [x ^ p for x, p in pairs]
+    defined = [1] * 4 + [0] * 4
+    target = produced + [-1] * 4
+    assert factors(pairs, produced)
+    assert not factors(kept, defined)
+    assert not factors(kept, target)
+    assert factors(list(zip(kept, defined)), target)
+
+    # A local result can cross another even if the archive retains every pair.
+    for allowed in (pairs[:-1], pairs):
+        left = {r for r in allowed if r[0] == 0}
+        right = {r for r in allowed if r[1] == 0}
+        assert left & right and left - right and right - left
+
+
 def main():
+    check_history_examples()
     cases = {"factorizations": 0, "partial_updates": 0, "retention": 0,
              "relabellings": 0}
     for n in range(1, 4):
