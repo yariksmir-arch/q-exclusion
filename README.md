@@ -6,14 +6,14 @@ The project begins with differences given in experience. **Experience is primary
 
 The philosophical zombie is a useful [illustration](docs/public/EXAMPLES.md), without adopting its physical/phenomenal division as the project's starting ontology. Equal behaviour or a physical description does not establish exhaustive substantive identity. A demand for an extra fact after a concrete difference has been explained must specify what it adds.
 
-**Q-exclusion** separates two tasks. The mathematical Q-test checks whether a specified answer follows from a stated account; failure calls for new content relative to that account. SS separately excludes an independent ontological remainder. When an allegedly inexplicable residue appears, first examine whether the question itself introduced that extra requirement. Missing knowledge alone establishes no such remainder, and the Q-test does not prove SS.
+**Q-exclusion** separates two tasks. The mathematical Q-test checks whether a specified answer follows from a stated account; failure calls for new content relative to that account. SS separately excludes additional ontological determinacy beyond substantive relations. When an allegedly inexplicable residue appears, first examine whether the question itself introduced that extra requirement. Missing knowledge alone establishes no such remainder, and the Q-test does not prove SS.
 
 The positive result is a more precise division of explanatory work: which particular differences and dependencies need accounting for, what supports a capacity or counterfactual, and which circumstances matter to responsibility? These questions retain their content under SS. The [worked examples](docs/public/EXAMPLES.md) distinguish them from the extra ontological demand. Known factorization, quotient, record and control mathematics checks what follows from supplied content and available access; no theorem-level mathematical novelty is claimed.
 
 ## Read
 
-- **Philosopher, 15–20 minutes:** [worked examples](docs/public/EXAMPLES.md) → [baseline](docs/public/OVERVIEW.md) → [argument map](docs/public/ARGUMENTS.md) → [objections and limits](docs/public/SCOPE.md).
-- **Mathematician, 30–60 minutes:** [formal guide and proof map](docs/public/RESULTS.md) → linked definitions, proofs and countermodels → [reproducibility](docs/public/REPRODUCIBILITY.md).
+- **Philosopher, 30–40 minutes:** [worked examples](docs/public/EXAMPLES.md) → [baseline](docs/public/OVERVIEW.md) → [argument map](docs/public/ARGUMENTS.md) → [objections and limits](docs/public/SCOPE.md).
+- **Mathematician, 2–3 hours:** [formal guide and proof map](docs/public/RESULTS.md) → linked definitions, proofs and countermodels → [reproducibility](docs/public/REPRODUCIBILITY.md).
 
 Applications, each with its own stated limits:
 
@@ -21,6 +21,7 @@ Applications, each with its own stated limits:
 - [Modality and possible worlds](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a completed world catalogue; interpretation conditional on SS.
 - [Open histories](docs/public/OPEN_HISTORIES.md): why SS does not entail absolute historical uniqueness; interpretive permission, not evidence for many worlds.
 - [Normativity, ethics and free will](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility; conditional application using existing theories, without deriving an ethical verdict.
+- [Mathematics, abstraction and structural necessity](docs/public/MATHEMATICS.md): abstraction as content-preserving generalization, Wigner's and Steiner's problems of applicability and other hard questions; uses existing factorization results and claims no new theorem.
 
 The [comparison map](docs/public/ARGUMENTS.md#philosophical-neighbours) locates the philosophical wager among its predecessors.
 

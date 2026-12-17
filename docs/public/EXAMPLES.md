@@ -26,7 +26,7 @@ The conclusion is **new content required relative to this account**, not that ca
 
 ### What adopting SS adds
 
-Under SS, a capacity difference must be a substantive organizational difference. The second proposal's independent modal remainder is excluded within that position, rather than left as an unresolved demand for a separate source of modality. Q alone does not establish this exclusion: it checks determination by the stated account, while SS is the additional philosophical commitment. Neither licenses treating the idle description as complete.
+Under SS, a capacity difference must be a substantive organizational difference. The second proposal's independent modal remainder is excluded within that position, as is a modal ground beyond that organization even if it is claimed to be necessarily connected, rather than left as an unresolved demand for a separate source of modality. Q alone does not establish this exclusion: it checks determination by the stated account, while SS is the additional philosophical commitment. Neither licenses treating the idle description as complete.
 
 ### The substantive question that remains
 
