@@ -60,7 +60,7 @@ Retain only (x,p). Both protocols give y=x⊕p, even though only A compares two 
 
 **PROP — transport.** Bijections transporting record values, tests, process graphs and defined domains preserve OH-P1–2 and the counterexamples. They preserve equality of outputs, membership and inclusion of the relevant fibres. OH-N1 also requires transport of U and its extension domain. Changing carriers while preserving only the profile image need not preserve a process or an extension fibre. New probes preserve old distinctions only if the old answers remain recoverable with their meanings intact.
 
-**CONJ OH-C1.** In particular systems independently formed, jointly usable and retained records may stabilize a historical distinction against specified disturbances. Fix the target, perturbations and formation criteria in advance. Compare redundant probes, copies and erasure. Common disturbances can destroy every record.
+**CONJ OH-C1.** Independently formed, retained records used together may preserve a historical distinction under specified disturbances. [Four switches](../docs/public/EXAMPLES.md#independent-constraints-can-correct-an-answer) give a finite witness under a one-entry error bound. Establishing that bound and the routes of formation for a physical system remains empirical. One common fault can invalidate it.
 
 **OPEN OH-O1.** Can a concrete historical inference with implemented retention, independent formation and interventions yield more than existing record, control and coordination results? This audit supplies no such theorem or physical prediction.
 

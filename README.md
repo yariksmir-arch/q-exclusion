@@ -19,7 +19,7 @@ When the particular differences and dependencies of a colour, a pain or a capaci
 
 Applications, each self-contained:
 
-- [Phenomenal structuralism](docs/public/PHENOMENAL_STRUCTURALISM.md): comparison with structuralist consciousness research; the Mary, novel-experience and lonely-experience objections.
+- [Phenomenal structuralism](docs/public/PHENOMENAL_STRUCTURALISM.md) asks what experiencing things together tells us about subjects and examines three objections.
 - [Modality](docs/public/MODALITY.md): capacities, constraints and counterfactuals without a catalogue of possible worlds.
 - [Open histories](docs/public/OPEN_HISTORIES.md) asks what makes a history one and whether counting histories can count observers.
 - [Normativity and agency](docs/public/NORMATIVITY.md): function, moral revision, control and responsibility.

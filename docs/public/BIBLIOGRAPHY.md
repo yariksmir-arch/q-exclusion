@@ -37,10 +37,13 @@ Fine (2012) and Schaffer (2009, 2016), cited under [relations](#relations-absenc
 
 ## Phenomenal structuralism
 
-These comparisons use the primary texts, including the argument and reply sections; see [the comparison](PHENOMENAL_STRUCTURALISM.md). No article is redistributed.
+See the [comparison and argument about unity](PHENOMENAL_STRUCTURALISM.md).
 
 | Reference | Use and reading location |
 |---|---|
+| Bayne, T. and Chalmers, D. J. (2003), [“What is the unity of consciousness?”](https://consc.net/papers/unity.html), in A. Cleeremans (ed.), *The Unity of Consciousness* ([DOI](https://doi.org/10.1093/acprof:oso/9780198508571.003.0002)) | §§2–3 of the author text distinguish subject, access and phenomenal unity and give the finite subsumption argument |
+| Roelofs, L. (2016), [“The unity of consciousness, within subjects and between subjects”](https://doi.org/10.1007/s11098-016-0658-7), *Philosophical Studies* 173, 3199–3221 | [Author abstract](https://researchportalplus.anu.edu.au/en/publications/the-unity-of-consciousness-within-subjects-and-between-subjects/) on sharing a token experience |
+| Pinto, Y. et al. (2023), [“Visual integration across fixation: automatic processes are split but conscious processes remain unified in the split-brain”](https://pmc.ncbi.nlm.nih.gov/articles/PMC10667445/), *Frontiers in Human Neuroscience* 17, 1278025 | DDC, experiments 1–2, including the question-mark trials. The interpretation of the task difference remains open |
 | Lyre, H. (2022), “Neurophenomenal structuralism. A philosophical agenda for a structuralist neuroscience of consciousness,” *Neuroscience of Consciousness* 2022(1), niac012; [DOI](https://doi.org/10.1093/nc/niac012), [full text](https://academic.oup.com/nc/article/2022/1/niac012/6673758) | Relational individuation, content/general consciousness distinction, spatiotemporal grounding; “Reductive physicalism” and “Neurophenomenal holism” |
 | Kleiner, J. (2024), “Towards a structural turn in consciousness science,” *Consciousness and Cognition* 119, 103653; [DOI](https://doi.org/10.1016/j.concog.2024.103653), [published text](https://epub.ub.uni-muenchen.de/120081/1/1-s2.0-S1053810024000205-main.pdf) | §§3–5: metaphysics, mapping limits and quality-space methodology |
 | Negro, N. (2025), “Three arguments against metaphysical structuralism in consciousness research,” *Synthese* 206, article 8; [DOI](https://doi.org/10.1007/s11229-025-05103-6), [published text](https://d-nb.info/1374625108/34) | §§2–4: target distinction, all three objections and considered replies |

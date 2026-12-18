@@ -57,8 +57,26 @@ def check_history_examples():
         assert left & right and left - right and right - left
 
 
+def check_comparisons():
+    # Order: AB, AC, BC, AD, BD. A single bad entry spoils at most one route.
+    origins = {}
+    for a, b, c, d in itertools.product((0, 1), repeat=4):
+        clean = (a ^ b, a ^ c, b ^ c, a ^ d, b ^ d)
+        for error in range(-1, 5):  # -1 means no error
+            row = tuple(v ^ (i == error) for i, v in enumerate(clean))
+            ab, ac, bc, ad, bd = row
+            assert (ab + (ac ^ bc) + (ad ^ bd) >= 2) == (a ^ b)
+            origins.setdefault(row, set()).add((error, c ^ d))
+        # One common fault on A mimics a change in A on every comparison.
+        assert tuple(v ^ (i in (0, 1, 3)) for i, v in enumerate(clean)) == (
+            1 ^ a ^ b, 1 ^ a ^ c, b ^ c, 1 ^ a ^ d, b ^ d)
+    # Both origins require an error, so a separate CD must now be correct.
+    assert origins[0, 1, 0, 0, 0] == {(1, 0), (2, 1)}
+
+
 def main():
     check_history_examples()
+    check_comparisons()
     cases = {"factorizations": 0, "partial_updates": 0, "retention": 0,
              "relabellings": 0}
     for n in range(1, 4):
