@@ -4,25 +4,23 @@ Two researchers each describe the comparison of their readings in a lab notebook
 
 ## The argument
 
-Suppose both entries trace back to the same pair of signals reaching a comparator and triggering one update. That episode belongs to both experimental histories. If a researcher ran the comparison again to check the first result, there were two comparisons, even if the notebook entries read exactly as before. What the entries say and the processes that produced them answer different questions.
+If the same signals reached a comparator and triggered one update, that comparison belongs to both experimental histories. If one researcher ran the comparison again, two comparisons took place even if the entries are identical.
 
-[Structural Sufficiency](OVERVIEW.md#structural-sufficiency) applies to the unity of a history as it does to the unity of a thing. The connections among events can give a history its unity and distinguish it from another. If a proposed bond among events has substantive content, it is another connection to investigate. If it has none, calling it necessary gives no grounds for distinguishing it from the unity already present.
+What connects events can give a history its unity and distinguish it from another. As with [a thing](RELATIONS.md#composition-levels-and-emergence), SS excludes a further bond beyond those relations, even a necessary one. Events can be connected even if nobody [reconstructs](OVERVIEW.md#determinacy-access-and-articulation) the connection or the records are lost.
 
-These connections can obtain whether or not anyone reconstructs them. A reconstruction is an [articulation](OVERVIEW.md#determinacy-access-and-articulation) of them. Losing the record of a comparison does not undo it, and reconstructing its result need not establish that anyone made it.
-
-The claim that there is absolutely only one history needs its own grounds. So does a claim of actual plurality. A *privileged* history raises a different question. What singles it out? Rejecting a selector with no substantive role settles neither count. “Open” means that SS presupposes no exhaustive completion. A unique past for a specified process is entirely compatible with this position.
+“Open” means SS presupposes no exhaustive completion. A unique past for a specified process is compatible with it. Absolute uniqueness and actual plurality each require grounds. Privileging one history requires saying what singles it out.
 
 ## Historical individuality
 
-Suppose each reading is a bit. The researchers keep the first reading and a bit indicating agreement or disagreement. Given this protocol, they can recover the second reading exactly. But the same two bits could have served as instructions for *producing* the second value, even if the instructions were never executed. The direction of dependence requires evidence about how the records were made.
+The [switch](MODALITY.md#what-gives-modality-positive-content) allows 00, 01 and 10. Run the experiment twice, obtaining 01 and 10. Pool the left and right readings separately. Combining them freely adds two pairs. The circuit rules out 11. It allows 00, though neither run produced it.
 
-The [factorization test](../../research/FACTORIZATION.md#af--what-articulation-names) tells us when a distinction carries over. On a given set of cases, a record determines an answer exactly when cases with the same record always give the same answer. For a question that applies only to some cases, the record must also settle which cases those are.
+**Did the two zeros come from one run?** The zeros alone cannot tell us. With both lists complete and each entry used exactly once, we can tell. Pairing the zeros would force us to pair the ones. The wiring and the remaining entries recover the pairing even without run numbers.
 
-Discriminating a difference, keeping it, using it and checking it through an independently formed record are separate achievements. Two independent probes that both read only the first bit can agree while leaving the second undetermined. A transient difference can matter without lasting evidence.
+Given a common run, the first bit and a record of agreement or disagreement determine the second bit. The same record could have served as instructions for producing a second reading. The instructions might never have been executed. The [test for what a record retains](MATHEMATICS.md#abstraction-and-universality) applies to occurrence and value separately. Where a question applies only to some cases, the record must also settle which ones.
 
-Even perfect retention need not give every local result a single place in a common tree. Suppose the allowed pairs are 00, 01 and 10. A zero on the left groups 00 with 01. A zero on the right groups 00 with 10. The groups overlap without nesting, so they cannot both be the sets of leaves below individual nodes. Listing the left result first repeats the right-hand zero. Reversing the order repeats the left-hand zero. Either tree can encode the pairs. Repetition in the tree alone gives no grounds for counting an extra observer.
+Now take all three allowed pairs. Can each local result occupy a single node of a tree, with exactly the matching pairs as leaves below it? A zero on the left groups 00 with 01. A zero on the right groups 00 with 10. These groups overlap without nesting, whereas the leaf sets below two nodes must be nested or disjoint. Listing the left result first repeats the right-hand zero, and vice versa. Either tree encodes the pairs. Repetition in the representation gives no grounds for counting another observer.
 
-These pairs are [possibilities](MODALITY.md), some of which may never occur. Actual processes may converge or recur. The order of entries in a list has no temporal force of its own. Cycles preclude a strict order and even a justified order may be partial, as in [Lamport's (1978)](https://doi.org/10.1145/359545.359563) account of local process order and messages.
+A tree of [possibilities](MODALITY.md) leaves open which events occur. Actual processes may converge or recur. The order of entries in a list has no temporal force of its own. Cycles preclude a strict order and even a justified order may be partial, as in [Lamport's (1978)](https://doi.org/10.1145/359545.359563) account of local process order and messages.
 
 Restoring a process to a checkpoint before it sent a message leaves the receiver’s record intact. A consistent recovery can require a cascade of rollbacks. The outside world cannot be relied upon to roll back at all ([Elnozahy et al. 2002](https://doi.org/10.1145/568522.568525), §§2.2, 2.5–2.6).
 
@@ -44,6 +42,6 @@ These are comparisons of explanatory role, not claims of equivalence. The projec
 
 ## Status
 
-The [formal report](../../research/OPEN_HISTORICAL_MULTIPLICITY.md) applies existing record, control and factorization results. The Q-test asks what a given account determines. A missing distinction may call for richer evidence. The argument about a further ground of unity rests on [SS](ARGUMENTS.md#against-a-necessary-ground).
+The [formal report](../../research/OPEN_HISTORICAL_MULTIPLICITY.md) tests what follows from the records. The argument against a further ground of unity rests on [SS](ARGUMENTS.md#against-a-necessary-ground).
 
 Whether independently formed records stabilize a historical distinction under specified disturbances remains an empirical question. A constraint such as a conservation balance can govern how processes combine without establishing which processes occur. Extending an account preserves earlier predictions only where the relevant comparisons and dynamics warrant the transfer. No new physics, derivation of the Born rule or solution to the measurement problem is claimed.

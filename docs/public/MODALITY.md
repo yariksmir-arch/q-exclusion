@@ -2,27 +2,23 @@
 
 ## What gives modality positive content?
 
-Under Structural Sufficiency, modality is a derivative articulation of actual relations and constraints, not an independent ontological layer. There is no modal ground beyond substantive differences and relations: neither a modal fact that could vary while they stay fixed, nor a necessarily connected modal ground behind them. This is a commitment of SS, not a mathematical proof or a refutation of every rival metaphysics. "Derivative" names explanatory dependence, not necessarily temporal succession. SS does not owe a derivation of modality from a wholly nonmodal basis: modal articulations express substantive constraints of actuality. Requiring a separate source of modality would reintroduce the modal primitive this position rejects.
+A switch connects a supply to the left lamp, to the right lamp or to neither. Consider steady states of a working circuit with no other supply. Write 1 for lit. The allowed pairs are 10, 01 and 00. Each lamp can light. The wiring excludes 11 even if no one has ever tried to light both.
 
-A device can have an output it has not yet produced. Evidence for that capacity may come from its construction, couplings and response rules, not merely from uncertainty about its current output. A theory articulates such relations when it says what is compatible with specified conditions, what those conditions exclude, and how a specified change would affect an outcome. This content need not wait for human articulation to obtain.
+The wiring supports these claims about what can happen even before the first use. A table by itself supplies no circuit, and the same idle reading can conceal [different capacities](EXAMPLES.md#what-makes-a-capacity-substantive).
 
-Consider a supplied circuit model in which two readout bits must agree. Without another condition, its admitted pairs are 00 and 11. Given a first-bit record of 1, the second bit must be 1 within that model. Given 0 instead, it must be 0. These are definite conditional consequences. The two tuples are comparison cases for this task, not two independently existing worlds. Whether the circuit implements the relation requires evidence beyond the table.
+For a specified nonempty class of cases, a claim is compatible if some case satisfies it and necessary relative to that class if all do. Neither an inconsistent class nor a missing specification gives a usable verdict. Admitted cases need never occur. Nothing requires a catalogue of worlds.
 
-Likewise, two devices can show the same idle readout while having different responses to a supported input. Equal idle records do not establish equal capacities. If a response relation is not supplied or justified, present ignorance does not settle whether the devices differ. Nor does it prove that any difference is inaccessible in principle, or that someone will eventually articulate it.
-
-For a declared nonempty comparison class, a proposition is compatible when it has a witness and necessary relative to that class when every admitted case satisfies it. These are scoped theoretical meanings. An inconsistent class supplies no usable modal verdict; a missing specification supplies no verdict at all. Mathematical admissibility alone establishes neither an independently existing alternative nor a capacity of the described arrangement. Better constraints can correct an earlier modal attribution.
+Under SS, modal claims articulate actual relations and constraints. This dependence is explanatory. It requires neither temporal succession nor a derivation from wholly nonmodal premises. SS excludes a further modal fact varying independently of these relations and a nonrelational ground necessarily tied to them.
 
 ## Articulation and what it describes
 
-A written sentence, a simulation run or an instrument record is itself produced in relations. That occurrence alone does not transfer its represented properties to what it describes. The distinction must be grounded in the case: record production and use, execution rules, correction procedures or interventions can establish it. A simulation of a locked door opening supplies an implemented simulation; evidence that the door can open is a separate matter. Conversely, an incomplete simulation is not evidence that the omitted hinge makes no difference.
-
-An articulation's occurrence introduces no distinguished global world or primitive marker of actuality, and a human reading is one form of articulation, not a condition of substantive difference ([articulation](OVERVIEW.md#determinacy-access-and-articulation)). That a modal difference, where it obtains, is a substantive difference of organization is SS's claim, not the Q-test's, and it certifies no particular account as complete.
+A simulation can display 11 by giving each lamp a separate control. That tells us what the simulation implements. Applying the result to the circuit requires evidence that the relevant connections carry over. Omitting a connection from the simulation leaves its physical role open. People can discover or correct a [description](OVERVIEW.md#determinacy-access-and-articulation) without bringing the constraint itself into existence.
 
 ## Counterfactuals without a completed world catalogue
 
-The circuit example supports a conditional because its response relation was supplied. Simply restricting records to cases with first bit 0 is conditioning, not a physical intervention. A claim about forcing that input requires a justified process or intervention rule and a statement of what it preserves. Different rules can yield different answers. SS supplies no universal similarity ranking, nearest-world selector or inference from observed correlation to causal dependence.
+Among the admitted pairs, a lit left lamp implies a dark right lamp. What would happen if we made the left lamp light? Moving the switch to the left disconnects the right lamp. Adding a separate supply to the left lamp while the switch stays on the right can light both. The second intervention changes a condition of the original problem.
 
-Concrete possibilities need not jointly assemble into one total history. Pairwise compatible constraints can fail jointly. No catalogue of all possibilities is postulated.
+Selecting runs by the left reading alone cannot tell us how that reading was produced. Counterfactual claims need grounds for what changes and what is preserved. SS supplies no universal similarity ranking or nearest-world selector. Even pairwise compatible constraints can [fail jointly](EXAMPLES.md#independent-constraints-can-correct-an-answer).
 
 ## Connections and differences
 
@@ -39,6 +35,6 @@ These comparisons concern the cited approaches, not reductions of them to SS. Th
 
 ## Limits
 
-A compatible alternative does not become an instantiated history because a theory represents it ([open histories](OPEN_HISTORIES.md)). The zombie excluded here is the organizational duplicate, with substantive organization held fixed. The standard argument fixes only the physical facts, whose exhaustiveness is disputed ([objections](SCOPE.md#strong-objections)). The modal interpretation does not show that conceivability fails to entail possibility, and it does not equate equal reports with equal experience.
+The limits of what follows from a description also matter for [zombies](SCOPE.md#strong-objections). SS excludes an organizational duplicate with experience removed. Whether fixing the physical facts fixes all substantive organization remains disputed. No general verdict about conceivability follows.
 
-What stays open is the adequacy of particular articulations: what warrants their constraints, capacities and counterfactual dependencies? A genuine circle arises if "substantive organization" is defined solely through the modal conclusions it is invoked to justify. Specifying response relations, conditions and their grounds must do more than restate the desired answer. These grounds need not be wholly nonmodal. This is a requirement on particular explanations, not a demand for a separate ontological source of modality.
+An explanation is circular if it specifies “organization” solely by the capacity it was meant to explain. What warrants the response relations and the conditions of their application? This question remains even when some of the grounds are themselves modal.

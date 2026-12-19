@@ -1,16 +1,18 @@
 # Q-Exclusion
 
-When the particular differences and dependencies of a colour, a pain or a capacity have been accounted for, is something still left over: a further fact of phenomenality, modality or grounding? This project argues that no ontological remainder is left. Where one seems required, it is worth asking first whether the question itself introduced the demand.
+Each of two lamps can light. Can they light together?
 
-**The starting point.** Inquiry begins with differences given in experience: colour, pain, remembered change, experienced action. Experience is primary access to determinacy. It is not a separate substance, a privileged first person or the cause of all other relations, and its articulations can be corrected. Scientific descriptions arise within this inquiry and can reshape later discrimination; their success does not make them the foundation of the determinacy through which they are built and checked.
+One switch powers the left lamp, the right lamp or neither. List the states of each lamp separately and both lists say *off, on*. Combining them freely gives a fourth state. Where did it come from?
 
-**The position.** *Structural Sufficiency* (SS) holds that there is no ontological determinacy beyond substantive differences and relations. This is stronger than supervenience. SS excludes not only a remainder that could vary while the relations stay fixed, but also a nonrelational ground claimed to be necessarily connected to them. It requires neither a complete description nor a global perspective, and it does not begin by dividing relations into phenomenal and nonphenomenal kinds.
+The lists left out the connection. We still have to explain how the switch works. Once we have, what further mechanism would be needed to exclude the fourth state?
 
-**The formal tool.** The project's name comes from the *Q-test*, a standard factorization criterion: an answer follows from a stated account exactly when it does not vary among cases the account treats as equal. A failed test shows that new content is needed relative to that account. It does not show that the content is nonstructural, and it does not prove SS. SS is defended by philosophical argument.
+This project asks a related question about an experience, a history or a thing. Once we have accounted for what holds it together, is there a further fact of unity to explain?
 
-**The argument.** A proposed further ground either carries content of its own, in which case it is one more substantive difference to investigate, or it carries none. In that case nothing distinguishes it from the determinacy it is supposed to ground. Necessary connection cannot supply the missing difference, because two articulations of one determinacy are also necessarily connected. The argument rests on the principle that distinctness requires a difference. Haecceitists, primitivists about grounding and Russellian views on which acquaintance reveals intrinsic natures each reject a premise. They are SS's main opponents. The [argument](docs/public/ARGUMENTS.md) states the premises and where they are contested.
+**Structural Sufficiency (SS)** holds that there is no ontological determinacy beyond substantive differences and relations. Even a further nonrelational ground necessarily tied to them would be an addition. This is stronger than supervenience. The [argument](docs/public/ARGUMENTS.md) asks what distinguishes such a ground from what it grounds. If a further dependence is specified, it belongs to the relations to be explained. If nothing distinguishes the proposed addition, calling it necessary cannot supply the difference. Defenders of primitive identity, primitive grounding and intrinsic qualities can challenge these steps.
 
-**What it yields.** The leftover question is replaced by definite ones: which differences and dependencies need explaining, what supports a capacity or counterfactual, and which circumstances bear on responsibility. These questions keep their full content under SS.
+**The starting point** is experience. Consider a pain, a remembered change or one grey looking darker beside another. How we articulate these differences is fallible. Science can correct us and change what we can distinguish. This starting point requires neither a privileged observer nor a complete view of all relations.
+
+**The Q-test** asks what an account retains. A given account determines an answer exactly when cases it treats alike give the same answer. This standard [factorization criterion](docs/public/MATHEMATICS.md#abstraction-and-universality) can expose a lost distinction. It cannot prove SS or decide which relations actually obtain.
 
 ## Read
 

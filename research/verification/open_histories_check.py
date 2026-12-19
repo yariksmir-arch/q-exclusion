@@ -20,6 +20,17 @@ def kernel_inclusion(obs, target):
                for i, x in enumerate(obs) for j, y in enumerate(obs))
 
 
+def combines_with_every_condition(m, r):
+    # Can we forget the run before asking whether r and d both hold?
+    yes = {v for v, flag in zip(m, r) if flag}
+    for d in itertools.product((0, 1), repeat=len(m)):
+        other = {v for v, flag in zip(m, d) if flag}
+        both = {v for v, a, b in zip(m, r, d) if a and b}
+        if both != (yes & other):
+            return False
+    return True
+
+
 def exact_update_exists(m, a):
     image = sorted(set(m))
     # -1 marks unavailable; enumerate partial updates, including domain.
@@ -50,10 +61,21 @@ def check_history_examples():
     assert not factors(kept, target)
     assert factors(list(zip(kept, defined)), target)
 
+    # The two runs 01 and 10 produce both zeros but no common zero.
+    runs = {(0, 1), (1, 0)}
+    left, right = zip(*runs)
+    pooled = set(itertools.product(left, right))
+    allowed = {(0, 0), (0, 1), (1, 0)}
+    assert pooled - allowed == {(1, 1)}
+    assert (pooled & allowed) - runs == {(0, 0)}
+    # Require every reading to be used exactly once.
+    matchings = [set(zip(left, perm)) for perm in itertools.permutations(right)]
+    assert [pairs_used for pairs_used in matchings if pairs_used <= allowed] == [runs]
+
     # A local result can cross another even if the archive retains every pair.
-    for allowed in (pairs[:-1], pairs):
-        left = {r for r in allowed if r[0] == 0}
-        right = {r for r in allowed if r[1] == 0}
+    for support in (allowed, pairs):
+        left = {r for r in support if r[0] == 0}
+        right = {r for r in support if r[1] == 0}
         assert left & right and left - right and right - left
 
 
@@ -82,7 +104,7 @@ def main():
     for n in range(1, 4):
         for m in itertools.product(range(2), repeat=n):
             for r in itertools.product(range(2), repeat=n):
-                assert factors(m, r) == kernel_inclusion(m, r)
+                assert factors(m, r) == kernel_inclusion(m, r) == combines_with_every_condition(m, r)
                 cases["factorizations"] += 1
             for a in itertools.product(range(-1, n), repeat=n):
                 saturated = all(m[i] != m[j] or (a[i] == -1) == (a[j] == -1)

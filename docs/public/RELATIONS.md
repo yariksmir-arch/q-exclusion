@@ -1,16 +1,16 @@
 # Relations, absence, chance and levels
 
-This application covers five topics in general metaphysics: the unity of relations and relata, absolute nothing, presence and absence, chance, and composition and levels. The same question is asked of each. Once the concrete relations have been taken into account, does a further fact remain that needs a ground beyond them? SS denies that any does, freely varying or necessarily connected, and [argues for the denial](ARGUMENTS.md#against-a-necessary-ground). The check below asks something narrower: does any of these topics supply a well-defined problem against the thesis? [Sources](BIBLIOGRAPHY.md#relations-absence-chance-and-levels) were checked against primary texts. Agreement with them supports particular claims; it does not make their authors proponents of SS.
+Does explaining a relation require a further fact that unites its terms? The [argument for SS](ARGUMENTS.md#against-a-necessary-ground) excludes such an addition, even if deemed necessary. This chapter tests that claim against particular problems. The [sources](BIBLIOGRAPHY.md#relations-absence-chance-and-levels) support specific comparisons without presupposing SS.
 
 ## Relations and relata
 
 Bradley (1893, ch. III, pp. 32–33) argued that a relation C between A and B must itself be related to them by a further relation D, which needs a further relation E, “and so on without limit”.
 
-The regress rests on a premise: relata and relation are each determinate on their own, so something must join them. SS rejects that premise for the reasons given in [the argument](ARGUMENTS.md#relation-and-relata): the two masses and their ordering are not three items awaiting connection, and neither is determinate apart from the relational facts they articulate. With the premise gone, nothing is left over to be joined, and the regress has no starting point.
+The regress assumes the relation and its terms are already determinate separately. Under SS, which body is heavier belongs to the relational fact itself. Reversing the order changes that fact although a list of the two names and the word “heavier” stays the same. Neither relations nor relata have absolute priority.
 
-The unity this describes is not a further item. It is not a unifier, a state of affairs over and above its constituents, or a whole that holds the content together. Saying the determinacy is one means only that no content remains to be connected. The difference between aRb and bRa is a difference in the relational fact, such as which body is heavier. It is not a difference in glue. SS gives neither relations nor relata absolute priority. It does not assert relations without relata, and it does not take relata as prior.
+**Strongest objection.** Either unity is a further item that stops the regress, or we have only the list. The dilemma takes the list as its starting point. But making the list has already lost the order. The [parity example](MATHEMATICS.md#records-translation-composition-and-proof) shows how even a complete collection of pairwise tables can lose a joint constraint. Recovering what an account omitted and adding a unifier to the relation itself are different tasks.
 
-**Strongest objection.** Either the unity is something, which would be the regress-stopper SS denies, or it is nothing, which leaves a mere list a, R, b. The dilemma assumes the content arrives as a list waiting to be unified. A list of three names is a lossy articulation. The [mathematics application](MATHEMATICS.md#records-translation-composition-and-proof) gives a precise analogue: the joint constraint x₁⊕x₂⊕x₃=0 cannot be recovered from its pairwise tables. Its unity is not an extra table. It is content that the pairwise articulation fails to record. A defender of a unifier, such as Armstrong's states of affairs (1997), must say what the unifier contributes beyond that determinacy. Surveys of the debate (Maurin 2012) and accounts of relations that relate by their nature (Betti 2015) converge with this diagnosis without adopting SS.
+What would a unifier such as Armstrong’s state of affairs (1997) contribute beyond that determinacy? Compare Maurin’s (2012) survey and Betti’s (2015) account of relations that relate by their nature.
 
 ## Absolute nothing
 
@@ -101,14 +101,7 @@ This audit does not start from emergence as one phenomenon with weak and strong 
 | Collective effects | Interaction terms absent from the parts taken singly | The interaction relations themselves |
 | Metaphysical emergence | Higher-level features with a subset of, or new, causal powers relative to their bases (J. Wilson 2021) | Comparison of dependence profiles |
 
-Each use has its own content and its own explanation. A general problem of emergence arises when four steps are taken:
-
-1. these different relations are gathered under one concept;
-2. the generalization removes their local specifics;
-3. the result is given a nature of its own;
-4. that nature is then required to be explained from a fundamental level.
-
-Step 3 is not warranted. No common content has been shown that would make the remaining concept universal in the sense of the [saturation criterion](MATHEMATICS.md#abstraction-and-universality). Once each relation has been answered, nothing remains that the concept names. The general question of how emergence arises from a fundamental level therefore has no content of its own beyond the particular questions.
+Calling both a phase transition and an obstacle to prediction “emergence” leaves open whether they have a common explanation. A proposed [generalization](MATHEMATICS.md#abstraction-and-universality) must show which constraints survive the differences it sets aside. Even a successful one gives us a shared constraint. What further nature of emergence would then have to arise from a fundamental level? The cases above supply no such additional content.
 
 **Strong emergence.** The candidates are a new regularity, a previously unknown interaction, irreducibility to a given model, or new causal powers (J. Wilson 2021 classifies these by comparing the powers of higher-level features with those of their bases). If there is concrete new content, it consists of new substantive relations, and irreducibility to an earlier description does not make it less structural. SS does not oppose strong emergence on the ground that it would violate the causal closure of some physical model, because SS certifies no model as complete. Once the semantic analysis is done, no separate ontological problem of emergence remains, only questions about which relations obtain, for physics, biology and the cognitive sciences to answer. The emergence of experience is no exception: its particular questions are the tasks recorded for [phenomenal structuralism](PHENOMENAL_STRUCTURALISM.md).
 
