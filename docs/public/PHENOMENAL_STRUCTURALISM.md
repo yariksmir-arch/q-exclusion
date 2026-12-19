@@ -6,18 +6,20 @@ Of two grey patches seen side by side, one looks darker. A photometer may establ
 
 Now let each of two viewers see and measure only one patch. Pooling their readings could settle the same question about luminance. It would leave open whether anyone saw one grey as darker alongside the other. If someone did, an explanation that distributes the two appearances between viewers and stops there loses the contrast itself.
 
-An experienced contrast gives us grounds for local unity. How far does it extend? Bayne and Chalmers (2003, §§2–3) ask whether all the phenomenal states of one subject at a time are experienced together. Their finite argument works if any two such states are subsumed by a state of that subject and subsumption is transitive. The encompassing state can itself enter the next pair. The argument starts with states attributed to one subject. Counting subjects from what is experienced together requires a further step.
+The experienced contrast already gives grounds for local unity. How far does it extend? Bayne and Chalmers (2003, §§2–3) ask whether all the phenomenal states of one subject at a time are experienced together. If any pair is subsumed by a phenomenal state of that subject and subsumption is transitive, the encompassing state can enter the next pair. The argument covers any finite selection. It starts with states attributed to one subject.
 
-Consider three particular experiences A, B and C at one time. Suppose A and B are experienced together, as are B and C, but we have grounds to exclude any experience encompassing all three. Two assumptions matter here.
+**Can we count in the other direction?** Suppose A and B are experienced together, as are B and C, at one time. Let B stand for the same particular experience throughout. What warrants attributing both pairs to the [same subject](OVERVIEW.md#determinacy-access-and-articulation)? Consider two assumptions.
 
-1. For each grouping experienced together, some subject has all its members.
+1. For each group experienced together, some subject has all its members.
 2. All the experiences a subject has at that time are experienced together.
 
-The first assumption, perhaps implicit in “experienced together”, supplies a subject for each pair. By the second, a subject having both pairs would have all three together. So **at least two subjects** are required. Since B is the very same occurrence, these two subjects would share it. Roelofs (2016) defends the possibility of such sharing. If each experience must instead belong to exactly one subject, the premises are inconsistent. Replacing B with two similar experiences changes the case.
+If B belongs to just one subject, the first assumption links both pairs to that subject. The second gives joint experience of all three. Two similar occurrences of B would supply no such link.
 
-More generally, under these assumptions each maximal group experienced together among a finite set requires a distinct subject. One subject covering two such groups would experience their union together, contrary to maximality. This gives a lower bound. The same evidence might leave other subjects unaccounted for.
+If joint experience of all three is ruled out, the two assumptions require at least two subjects sharing B. Roelofs (2016) defends the possibility of sharing. Insisting on sole ownership makes these premises inconsistent.
 
-Establishing the negative premise is crucial. A missing joint report alone cannot rule out a joint experience. In a split-brain study, patient DDC performed at chance when matching simultaneous shapes across visual fields, yet above chance when a later cue in the opposite field called for identifying the earlier shape (Pinto et al. 2023, experiments 1–2). The tasks differ in what must be combined and when. Neither result counts subjects.
+For any finite selection, distinct maximal groups experienced together require distinct subjects. A subject covering two would experience their union together. This gives a lower bound. With sole ownership, overlapping groups must combine, so the maximal groups partition the selection.
+
+A missing joint report cannot establish that there was no joint experience. In a split-brain study, patient DDC performed at chance when matching simultaneous shapes across visual fields, yet above chance when a later cue in the opposite field called for identifying the earlier shape (Pinto et al. 2023, experiments 1–2). The tasks differ in what must be combined and when. Neither result counts subjects.
 
 [Structural Sufficiency](ARGUMENTS.md#against-a-necessary-ground) supplies no rule for assigning experiences to subjects. How an experience is given to someone can itself have substantive character. If belonging to one subject means more than the joint appearance, what further relation does it express? Continuity of a point of view, for instance, reaches beyond this occasion. SS excludes a further bearer whose sole role is to confer the unity already specified, even if that bearer is deemed necessary.
 

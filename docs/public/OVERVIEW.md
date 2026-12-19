@@ -27,23 +27,27 @@ These questions supply no universal test for existence. A felt difference needs 
 
 ## Relations and relata
 
-"Differences and relations" does not name two kinds of item to be joined. That one body is heavier than another can be stated through the relation or through the bodies as related. Neither relata nor relation is determinate on its own, so Bradley's regress, which asks what relates the relation to its terms, has no starting point, and the unity involved is not a further entity. SS gives neither relations nor relata absolute priority. The [argument](ARGUMENTS.md#relation-and-relata) extends to [composition and emergence](RELATIONS.md).
+When one body is heavier than another, the same fact distinguishes them in weight and relates them in one comparison. Treating the two bodies and the ordering as independently determinate leaves us asking what joins the three. SS contests that starting point. Neither the relata nor their relation has absolute priority. The [argument](ARGUMENTS.md#relation-and-relata) addresses Bradley’s regress and extends to [composition and emergence](RELATIONS.md).
 
 ## Determinacy, access and articulation
 
 An *articulation* is a perception, record, report or other relation considered for the differences it carries. Which questions can it settle? Which procedures can produce and use it? What changes when those procedures change?
 
-The Q-test addresses determination within a declared account. For maps U:B⁺→B and F:B⁺→Y, U determines F exactly when F is constant on the fibres of U. The factor is unique on the image of U. A quotient identifies inputs only relative to the distinctions retained. Failure exhibits cases the account treats alike despite different answers. It leaves open whether the difference obtains, how to detect it and whether to accept SS.
+**What has to be the same for the inference to work?** In the [two-lamp circuit](MODALITY.md#what-gives-modality-positive-content), each lamp can light. Lighting both at once would require one setting that powers both. In [two laboratory notebooks](OPEN_HISTORIES.md#historical-individuality), the question is whether two entries concern one run. In [experience](PHENOMENAL_STRUCTURALISM.md#what-holds-an-experience-together), it may be whether two contrasts are present to one subject.
 
-Consider a [one-use instrument](../../research/FACTORIZATION.md#af--what-articulation-names). Any yes-or-no question about its wiring can be answered if chosen in advance. No single reading answers every question we might ask later. A second reading can make the distinctions jointly available. Construction and [maintenance](EXAMPLES.md#construction-can-enable-and-maintain-a-read) can also enable a procedure that was already part of a larger repertoire.
+**When can we safely forget a distinction?** If the answer stays the same across the cases we group together, we can use it in combination with any further condition. Otherwise a single label can conceal incompatible answers. The [exact criterion](MATHEMATICS.md#abstraction-and-universality) also works in reverse.
 
-An instruction can help bring about the event it describes. How it was produced, executed and corrected can justify a particular boundary between articulation and subject matter. There is no universal division into two domains. A lost record need not undo the event. Equal reports can conceal different experiences. Lack of access alone establishes neither identity nor difference. Physiological and experiential comparisons need grounds for identifying what carries across.
+This is the Q-test. For maps U:B⁺→B and F:B⁺→Y, U determines F exactly when F is constant on each fibre of U. The factor is unique on the image of U. The test establishes neither what occurs nor how to find the answer.
 
-Generalization lets us use a relation in new cases by omitting differences irrelevant to it. In [mathematics](MATHEMATICS.md) a constraint survives abstraction exactly when it is independent of the differences removed. Where the transfer is justified, a generalization can unify accounts that previously seemed unrelated. A shared concept alone establishes neither a common nature nor the priority of the more general account. SS mandates neither a plurality of models nor a single final theory.
+A [one-use instrument](../../research/FACTORIZATION.md#af--what-articulation-names) can answer any yes-or-no question about its wiring if we choose the question in advance. No single reading answers them all. A second reading can change that. [Construction and maintenance](EXAMPLES.md#construction-can-enable-and-maintain-a-read) can change immediate access even within a fixed repertoire.
+
+An instruction can help bring about the event it describes. Production, execution and correction can justify a local boundary between articulation and subject matter. A lost record need not undo an event. Equal reports can conceal different experiences. Lack of access alone establishes neither identity nor difference.
+
+Generalization can unify accounts where their constraints carry over. A shared term alone establishes neither a common nature nor the priority of the more general account. SS mandates neither a plurality of models nor a single final theory.
 
 ## Universal scope without a global perspective
 
-SS applies to its own formulation, itself an articulation within relations. Stating a universal commitment about determinacy neither certifies it nor presupposes a standpoint from which all relations can be surveyed. A local explanation can identify its dependencies and remain open to correction without a prior inventory of everything.
+The formulation of SS is itself an articulation within relations. Stating a universal commitment about determinacy neither certifies it nor presupposes a standpoint from which all relations can be surveyed. A local explanation can identify its dependencies and remain open to correction without a prior inventory of everything.
 
 ## Local access and objectivity
 

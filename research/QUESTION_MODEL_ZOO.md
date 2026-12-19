@@ -26,7 +26,7 @@ Each finite E is named comparison data, not a universe of possibilities.
 | Competing restrictions | {0} and {1} both maximal resolving subsets, exchanged by adequate swap; no invariant selector |
 | Whole Boolean query | F=G=(0,1), U constant: each ambiguous, F XOR G=0 determinate |
 | Joint correlation | Joint diagonal {(0,0),(1,1)} strictly smaller than marginal product |
-| CI/change pattern | Persistence ambiguous with d=0: Boolean change 0, packet ambiguous (existing OC4) |
+| [CI-CM6](CORRELATION_IDENTITY_MODEL_ZOO.md) | For 00→00 both matchings give zero differences. For 00→01 each gives one, at a different initial slot. |
 | Unavailable decoder | U=id two labels, Q=id; declared decoder grammar constants only, no answer route |
 | Presentation | 24 extension permutations and answer reversal preserve whole images/status |
 | Extension expansion | Singleton support factors, adjoining conflicting extension destroys point factor |

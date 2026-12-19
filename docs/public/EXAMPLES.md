@@ -16,11 +16,13 @@ These witnesses isolate determination, access and retention. They prove nothing 
 
 ### A report can omit a distinction
 
-Let X={00,01,10,11}, let the readout a return the first bit and let the target b be the second. Since a(00)=a(01) but b(00)≠b(01), no decoder of a determines b, and no relabelling or classifier d(a) changes this. An implemented b-probe can change access; a mathematical function named b supplies no instrument.
+In the [two-lamp circuit](MODALITY.md#what-gives-modality-positive-content), record only the number lit. If it rises from zero to one, exactly one lamp ends in a different state. No recoding tells us which. A mathematical function distinguishing 10 from 01 supplies no detector.
 
 ### Static sufficiency can fail under update
 
-A record on {a,b,c} returns 0,0,1 and suffices for that present readout. An update sending a to a and b to c takes equal records to unequal ones, so no deterministic update on records alone exists. An operation enabled at a and disabled at b fails for a different reason: its domain does not respect the record's classes. The [control proofs](../../research/CONTROL_THEORY.md) distinguish the two failures.
+Two readings of one can hide a change of setting. Now hold the setting fixed and disconnect the left lamp with a separate switch. The count can fall to zero or stay at one. This reveals which lamp was lit at the second reading. Either could have been lit first.
+
+Can we use a [control](../../research/CONTROL_THEORY.md) enabled at 10 and disabled at 01? The count alone cannot tell us.
 
 ### Independent constraints can correct an answer
 

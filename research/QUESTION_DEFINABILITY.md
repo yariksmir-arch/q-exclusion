@@ -71,8 +71,9 @@ are new input, not a proof about the original class.
 On one two-element fibre, F=G=id each fails point descent, but F XOR G=0
 descends. Ans_(F,G)={(0,0),(1,1)} is strictly smaller than
 Ans_F×Ans_G. The identity Ans_h(F,G)=h[Ans_(F,G)] uses the joint image,
-not a product substitution. Constant change with ambiguous persistence is
-a zero-change contrast can coexist with ambiguous persistence; CI joint completions, CPG-M2 and CPC4 supply finite witnesses.
+not a product substitution. CPG-M2 and CPC4 show how marginals can lose
+pairing information. The [number of differing bits](QUESTION_MODEL_ZOO.md#named-countermodels)
+can survive that loss.
 Gauge-like parity of two simultaneously flipped Boolean coordinates is an
 L0 analogy only, not a physical symmetry process. A descended composite does
 not make internal variables available. Partial questions need domain saturation
